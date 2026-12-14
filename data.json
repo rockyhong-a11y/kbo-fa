@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T01:42:00+09:00",
+  "checkedAt": "2026-12-15T08:06:00+09:00",
   "compensation": {
     "detail": "홍창기 이적 보상: LG는 보상선수 1명 + 보상금 10억4000만원, 또는 보상금 15억6000만원 중 선택. 선택 기한은 보도마다 엇갈려 단정하지 않음.",
     "status": "미확정"
@@ -1046,5 +1046,3786 @@
         "군 전역: 장재영·이승원·이종민 합류"
       ]
     }
-  ]
+  ],
+  "leagues": {
+    "mlb": {
+      "signed": [
+        {
+          "name": "Tarik Skubal",
+          "detail": "LAD → NYM · 9년 $450M"
+        },
+        {
+          "name": "Freddy Peralta",
+          "detail": "TB → BAL · 5년 $125M"
+        },
+        {
+          "name": "Trevor Rogers",
+          "detail": "BAL → CHC · 5년 $120M"
+        },
+        {
+          "name": "사토 데루아키",
+          "detail": "한신 → CHC · 6년 $120M"
+        },
+        {
+          "name": "Adrian Morejon",
+          "detail": "SD → TOR · 5년 $115M"
+        },
+        {
+          "name": "Seiya Suzuki",
+          "detail": "CHC → SD · 5년 $110M"
+        },
+        {
+          "name": "Michael King",
+          "detail": "SD 잔류 · 4년 $108M"
+        },
+        {
+          "name": "다이라 가이마",
+          "detail": "세이부 → TOR · 5년 $80M"
+        },
+        {
+          "name": "Jake Bauers",
+          "detail": "MIL → BOS · 4년 $58M"
+        },
+        {
+          "name": "Dustin May",
+          "detail": "MIL → CWS · 3년 $52.5M"
+        },
+        {
+          "name": "Shota Imanaga",
+          "detail": "CHC → TEX · 3년 $51M"
+        },
+        {
+          "name": "Foster Griffin",
+          "detail": "CLE 잔류 · 3년 $48M"
+        },
+        {
+          "name": "Luis Arraez",
+          "detail": "PHI → NYY · 3년 $45M"
+        },
+        {
+          "name": "Ty France",
+          "detail": "SD 잔류 · 6년 $45M"
+        },
+        {
+          "name": "Nick Martinez",
+          "detail": "TB → CWS · 2년 $44M"
+        },
+        {
+          "name": "Patrick Sandoval",
+          "detail": "BOS → COL · 3년 $42M"
+        },
+        {
+          "name": "Tyler Mahle",
+          "detail": "ATL 잔류 · 2년 $40M"
+        },
+        {
+          "name": "Alex Vesia",
+          "detail": "LAD → NYM · 3년 $39M"
+        },
+        {
+          "name": "Bryan Abreu",
+          "detail": "HOU → SD · 3년 $37.5M"
+        },
+        {
+          "name": "Evan Phillips",
+          "detail": "LAD → ATL · 3년 $35M"
+        }
+      ],
+      "unsigned": [
+        {
+          "name": "Randy Arozarena",
+          "detail": "SEA · LF"
+        },
+        {
+          "name": "Brandon Lowe",
+          "detail": "PIT · 2B"
+        },
+        {
+          "name": "Ian Happ",
+          "detail": "CHC · LF"
+        },
+        {
+          "name": "Raisel Iglesias",
+          "detail": "ATL · 마무리"
+        },
+        {
+          "name": "Casey Mize",
+          "detail": "SD · SP"
+        },
+        {
+          "name": "Robbie Ray",
+          "detail": "SD · SP"
+        },
+        {
+          "name": "Carson Kelly",
+          "detail": "CHC · C"
+        },
+        {
+          "name": "Taylor Ward",
+          "detail": "SEA · OF"
+        },
+        {
+          "name": "Trent Grisham",
+          "detail": "NYY · CF"
+        },
+        {
+          "name": "George Springer",
+          "detail": "TOR · DH/OF"
+        },
+        {
+          "name": "J.P. Crawford",
+          "detail": "SEA · SS"
+        },
+        {
+          "name": "Eugenio Suarez",
+          "detail": "CIN · 3B"
+        },
+        {
+          "name": "Brandon Woodruff",
+          "detail": "MIL · SP"
+        },
+        {
+          "name": "Gregory Soto",
+          "detail": "PIT · RP"
+        },
+        {
+          "name": "Zac Gallen",
+          "detail": "ARI · SP"
+        }
+      ],
+      "lineups": [
+        {
+          "team": "BAL",
+          "batting": [
+            {
+              "pos": "1번 2B",
+              "name": "Holliday",
+              "note": ""
+            },
+            {
+              "pos": "2번 1B",
+              "name": "Alonso",
+              "note": ""
+            },
+            {
+              "pos": "3번 SS",
+              "name": "Henderson",
+              "note": ""
+            },
+            {
+              "pos": "4번 3B",
+              "name": "Encarnacion-Strand",
+              "note": ""
+            },
+            {
+              "pos": "5번 C",
+              "name": "Basallo",
+              "note": ""
+            },
+            {
+              "pos": "6번 DH",
+              "name": "Westburg",
+              "note": ""
+            },
+            {
+              "pos": "7번 LF",
+              "name": "Beavers",
+              "note": ""
+            },
+            {
+              "pos": "8번 CF",
+              "name": "Robert Jr.",
+              "note": ""
+            },
+            {
+              "pos": "9번 RF",
+              "name": "Cowser",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Peralta",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Bradish",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Baz",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Young",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Povich",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Helsley",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "BOS",
+          "batting": [
+            {
+              "pos": "1번 LF",
+              "name": "Anthony",
+              "note": ""
+            },
+            {
+              "pos": "2번 C",
+              "name": "Rutschman",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "Contreras",
+              "note": ""
+            },
+            {
+              "pos": "4번 DH",
+              "name": "Bauers",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Mead",
+              "note": ""
+            },
+            {
+              "pos": "6번 RF",
+              "name": "Abreu",
+              "note": ""
+            },
+            {
+              "pos": "7번 CF",
+              "name": "Rafaela",
+              "note": ""
+            },
+            {
+              "pos": "8번 3B",
+              "name": "Durbin",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Story",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Crochet",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Tolle",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "R.Suarez",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Bennett",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Bello",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Chapman",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "NYY",
+          "batting": [
+            {
+              "pos": "1번 2B",
+              "name": "Arraez",
+              "note": ""
+            },
+            {
+              "pos": "2번 DH",
+              "name": "Rice",
+              "note": ""
+            },
+            {
+              "pos": "3번 RF",
+              "name": "Judge",
+              "note": ""
+            },
+            {
+              "pos": "4번 LF",
+              "name": "Bellinger",
+              "note": ""
+            },
+            {
+              "pos": "5번 1B",
+              "name": "L.Garcia",
+              "note": ""
+            },
+            {
+              "pos": "6번 CF",
+              "name": "Jones",
+              "note": ""
+            },
+            {
+              "pos": "7번 SS",
+              "name": "Lombard Jr.",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "Wells",
+              "note": ""
+            },
+            {
+              "pos": "9번 3B",
+              "name": "McMahon",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Schlittler",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Fried",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Cole",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Rodon",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Warren",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Bednar",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "TB",
+          "batting": [
+            {
+              "pos": "1번 DH",
+              "name": "Y.Diaz",
+              "note": ""
+            },
+            {
+              "pos": "2번 1B",
+              "name": "Aranda",
+              "note": ""
+            },
+            {
+              "pos": "3번 3B",
+              "name": "Caminero",
+              "note": ""
+            },
+            {
+              "pos": "4번 C",
+              "name": "Hicks",
+              "note": ""
+            },
+            {
+              "pos": "5번 LF",
+              "name": "Simpson",
+              "note": ""
+            },
+            {
+              "pos": "6번 RF",
+              "name": "Mesa Jr.",
+              "note": ""
+            },
+            {
+              "pos": "7번 CF",
+              "name": "DeLuca",
+              "note": ""
+            },
+            {
+              "pos": "8번 2B",
+              "name": "Palacios",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Walls",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Rasmussen",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "McClanahan",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Jax",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Boyd",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Pepiot",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Baker",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "TOR",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "Bateman",
+              "note": ""
+            },
+            {
+              "pos": "2번 LF",
+              "name": "Lukes",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "Guerrero Jr.",
+              "note": ""
+            },
+            {
+              "pos": "4번 C",
+              "name": "Kirk",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Chisholm Jr.",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "Okamoto",
+              "note": ""
+            },
+            {
+              "pos": "7번 RF",
+              "name": "Barger",
+              "note": ""
+            },
+            {
+              "pos": "8번 DH",
+              "name": "Santander",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Gimenez",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Cease",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Soriano",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Yesavage",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Taira",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Ponce",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Varland/Morejon 미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "CWS",
+          "batting": [
+            {
+              "pos": "1번 LF",
+              "name": "Antonacci",
+              "note": ""
+            },
+            {
+              "pos": "2번 C",
+              "name": "Teel",
+              "note": ""
+            },
+            {
+              "pos": "3번 3B",
+              "name": "Vargas",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "Murakami",
+              "note": ""
+            },
+            {
+              "pos": "5번 DH",
+              "name": "Benintendi",
+              "note": ""
+            },
+            {
+              "pos": "6번 2B",
+              "name": "Meidroth",
+              "note": ""
+            },
+            {
+              "pos": "7번 CF",
+              "name": "Peters",
+              "note": ""
+            },
+            {
+              "pos": "8번 RF",
+              "name": "B.Montgomery",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "C.Montgomery",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Martinez",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Burke",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "May",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Taylor",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Kay",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "CLE",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "Kwan",
+              "note": ""
+            },
+            {
+              "pos": "2번 3B",
+              "name": "Ramirez",
+              "note": ""
+            },
+            {
+              "pos": "3번 RF",
+              "name": "DeLauter",
+              "note": ""
+            },
+            {
+              "pos": "4번 DH",
+              "name": "Adell",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Bazzana",
+              "note": ""
+            },
+            {
+              "pos": "6번 LF",
+              "name": "A.Martinez",
+              "note": ""
+            },
+            {
+              "pos": "7번 1B",
+              "name": "Manzardo",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "Bailey",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Rocchio",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Williams",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Messick",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Griffin",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Bibee",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Cantillo",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "C.Smith",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "DET",
+          "batting": [
+            {
+              "pos": "1번 3B",
+              "name": "McGonigle",
+              "note": ""
+            },
+            {
+              "pos": "2번 2B",
+              "name": "Lee",
+              "note": ""
+            },
+            {
+              "pos": "3번 DH",
+              "name": "Keith",
+              "note": ""
+            },
+            {
+              "pos": "4번 LF",
+              "name": "Greene",
+              "note": ""
+            },
+            {
+              "pos": "5번 C",
+              "name": "Dingler",
+              "note": ""
+            },
+            {
+              "pos": "6번 RF",
+              "name": "Carpenter",
+              "note": ""
+            },
+            {
+              "pos": "7번 1B",
+              "name": "Torkelson",
+              "note": ""
+            },
+            {
+              "pos": "8번 CF",
+              "name": "Clark",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Kim Ha-Seong",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Gausman",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Valdez",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Melton",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Montero",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Jobe",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Pagan",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "KC",
+          "batting": [
+            {
+              "pos": "1번 C",
+              "name": "Jensen",
+              "note": ""
+            },
+            {
+              "pos": "2번 SS",
+              "name": "Witt Jr.",
+              "note": ""
+            },
+            {
+              "pos": "3번 RF",
+              "name": "Caglianone",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "Pasquantino",
+              "note": ""
+            },
+            {
+              "pos": "5번 3B",
+              "name": "Bohm",
+              "note": ""
+            },
+            {
+              "pos": "6번 2B",
+              "name": "Massey",
+              "note": ""
+            },
+            {
+              "pos": "7번 DH",
+              "name": "Perez",
+              "note": ""
+            },
+            {
+              "pos": "8번 LF",
+              "name": "Rave",
+              "note": ""
+            },
+            {
+              "pos": "9번 CF",
+              "name": "Roccaforte",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Wacha",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Miller",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Cameron",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Lugo",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Dobnak",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "MIN",
+          "batting": [
+            {
+              "pos": "1번 RF",
+              "name": "Keaschall",
+              "note": ""
+            },
+            {
+              "pos": "2번 DH",
+              "name": "Buxton",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "Clemens",
+              "note": ""
+            },
+            {
+              "pos": "4번 C",
+              "name": "Jeffers",
+              "note": ""
+            },
+            {
+              "pos": "5번 3B",
+              "name": "Lee",
+              "note": ""
+            },
+            {
+              "pos": "6번 CF",
+              "name": "Jenkins",
+              "note": ""
+            },
+            {
+              "pos": "7번 SS",
+              "name": "Culpepper",
+              "note": ""
+            },
+            {
+              "pos": "8번 LF",
+              "name": "Roden",
+              "note": ""
+            },
+            {
+              "pos": "9번 2B",
+              "name": "Sosa",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Gray",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Ryan",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Bradley",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Kremer",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Prielipp",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Hoffman",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "HOU",
+          "batting": [
+            {
+              "pos": "1번 SS",
+              "name": "Pena",
+              "note": ""
+            },
+            {
+              "pos": "2번 LF",
+              "name": "Alvarez",
+              "note": ""
+            },
+            {
+              "pos": "3번 DH",
+              "name": "Paredes",
+              "note": ""
+            },
+            {
+              "pos": "4번 C",
+              "name": "Y.Diaz",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Altuve",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "Correa",
+              "note": ""
+            },
+            {
+              "pos": "7번 1B",
+              "name": "Walker",
+              "note": ""
+            },
+            {
+              "pos": "8번 CF",
+              "name": "Spence",
+              "note": ""
+            },
+            {
+              "pos": "9번 RF",
+              "name": "C.Smith",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Brown",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Wesneski",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Javier",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Lambert",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Imai",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Hader",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "LAA",
+          "batting": [
+            {
+              "pos": "1번 SS",
+              "name": "Neto",
+              "note": ""
+            },
+            {
+              "pos": "2번 LF",
+              "name": "Trout",
+              "note": ""
+            },
+            {
+              "pos": "3번 RF",
+              "name": "Meckler",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "Schanuel",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Grissom",
+              "note": ""
+            },
+            {
+              "pos": "6번 C",
+              "name": "Ballesteros",
+              "note": ""
+            },
+            {
+              "pos": "7번 CF",
+              "name": "Siri",
+              "note": ""
+            },
+            {
+              "pos": "8번 DH",
+              "name": "J.Lowe",
+              "note": ""
+            },
+            {
+              "pos": "9번 3B",
+              "name": "Guzman",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Detmers",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Urena",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Kikuchi",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Johnson",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "G.Rodriguez",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Joyce",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "ATH",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "Bolte",
+              "note": ""
+            },
+            {
+              "pos": "2번 1B",
+              "name": "Kurtz",
+              "note": ""
+            },
+            {
+              "pos": "3번 C",
+              "name": "Langeliers",
+              "note": ""
+            },
+            {
+              "pos": "4번 RF",
+              "name": "Butler",
+              "note": ""
+            },
+            {
+              "pos": "5번 3B",
+              "name": "Gelof",
+              "note": ""
+            },
+            {
+              "pos": "6번 LF",
+              "name": "Soderstrom",
+              "note": ""
+            },
+            {
+              "pos": "7번 DH",
+              "name": "Rooker",
+              "note": ""
+            },
+            {
+              "pos": "8번 SS",
+              "name": "Wilson",
+              "note": ""
+            },
+            {
+              "pos": "9번 2B",
+              "name": "Walton",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Severino",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Ginn",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Jump",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Lopez",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Medina",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "SEA",
+          "batting": [
+            {
+              "pos": "1번 LF",
+              "name": "Donovan",
+              "note": ""
+            },
+            {
+              "pos": "2번 CF",
+              "name": "Rodriguez",
+              "note": ""
+            },
+            {
+              "pos": "3번 DH",
+              "name": "Canzone",
+              "note": ""
+            },
+            {
+              "pos": "4번 C",
+              "name": "Raleigh",
+              "note": ""
+            },
+            {
+              "pos": "5번 1B",
+              "name": "Naylor",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "Garcia",
+              "note": ""
+            },
+            {
+              "pos": "7번 RF",
+              "name": "Montes",
+              "note": ""
+            },
+            {
+              "pos": "8번 2B",
+              "name": "Young",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Emerson",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Gilbert",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Woo",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Kirby",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Anderson",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Hancock",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Munoz",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "TEX",
+          "batting": [
+            {
+              "pos": "1번 LF",
+              "name": "Langford",
+              "note": ""
+            },
+            {
+              "pos": "2번 SS",
+              "name": "Seager",
+              "note": ""
+            },
+            {
+              "pos": "3번 3B",
+              "name": "Jung",
+              "note": ""
+            },
+            {
+              "pos": "4번 RF",
+              "name": "Nimmo",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Duran",
+              "note": ""
+            },
+            {
+              "pos": "6번 DH",
+              "name": "Raley",
+              "note": ""
+            },
+            {
+              "pos": "7번 1B",
+              "name": "Burger",
+              "note": ""
+            },
+            {
+              "pos": "8번 CF",
+              "name": "Mullins",
+              "note": ""
+            },
+            {
+              "pos": "9번 C",
+              "name": "Jansen",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "deGrom",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Eovaldi",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Imanaga",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Gore",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Rocker",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Latz",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "ATL",
+          "batting": [
+            {
+              "pos": "1번 C",
+              "name": "Baldwin",
+              "note": ""
+            },
+            {
+              "pos": "2번 RF",
+              "name": "Acuna Jr.",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "Olson",
+              "note": ""
+            },
+            {
+              "pos": "4번 CF",
+              "name": "Harris II",
+              "note": ""
+            },
+            {
+              "pos": "5번 SS",
+              "name": "Dubon",
+              "note": ""
+            },
+            {
+              "pos": "6번 2B",
+              "name": "Albies",
+              "note": ""
+            },
+            {
+              "pos": "7번 LF",
+              "name": "Yastrzemski",
+              "note": ""
+            },
+            {
+              "pos": "8번 3B",
+              "name": "Riley",
+              "note": ""
+            },
+            {
+              "pos": "9번 DH",
+              "name": "Profar",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Sale",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Mahle",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Fuentes",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Elder",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Smith-Shawver",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Suarez",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "MIA",
+          "batting": [
+            {
+              "pos": "1번 SS",
+              "name": "Lopez",
+              "note": ""
+            },
+            {
+              "pos": "2번 1B",
+              "name": "Stowers",
+              "note": ""
+            },
+            {
+              "pos": "3번 LF",
+              "name": "Hernandez",
+              "note": ""
+            },
+            {
+              "pos": "4번 RF",
+              "name": "Conine",
+              "note": ""
+            },
+            {
+              "pos": "5번 3B",
+              "name": "Sanoja",
+              "note": ""
+            },
+            {
+              "pos": "6번 2B",
+              "name": "Edwards",
+              "note": ""
+            },
+            {
+              "pos": "7번 DH",
+              "name": "Caissie",
+              "note": ""
+            },
+            {
+              "pos": "8번 CF",
+              "name": "Ruiz",
+              "note": ""
+            },
+            {
+              "pos": "9번 C",
+              "name": "Mack",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "NYM",
+          "batting": [
+            {
+              "pos": "1번 SS",
+              "name": "Lindor",
+              "note": ""
+            },
+            {
+              "pos": "2번 LF",
+              "name": "Soto",
+              "note": ""
+            },
+            {
+              "pos": "3번 3B",
+              "name": "Bichette",
+              "note": ""
+            },
+            {
+              "pos": "4번 RF",
+              "name": "Benge",
+              "note": ""
+            },
+            {
+              "pos": "5번 1B",
+              "name": "Young",
+              "note": ""
+            },
+            {
+              "pos": "6번 DH",
+              "name": "Polanco",
+              "note": ""
+            },
+            {
+              "pos": "7번 2B",
+              "name": "Baty",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "Alvarez",
+              "note": ""
+            },
+            {
+              "pos": "9번 CF",
+              "name": "Ewing",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Skubal",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "McLean",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Scott",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Thornton",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Manaea",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Williams",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "PHI",
+          "batting": [
+            {
+              "pos": "1번 SS",
+              "name": "Turner",
+              "note": ""
+            },
+            {
+              "pos": "2번 DH",
+              "name": "Schwarber",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "Harper",
+              "note": ""
+            },
+            {
+              "pos": "4번 2B",
+              "name": "Torres",
+              "note": ""
+            },
+            {
+              "pos": "5번 3B",
+              "name": "Stott",
+              "note": ""
+            },
+            {
+              "pos": "6번 RF",
+              "name": "Marsh",
+              "note": ""
+            },
+            {
+              "pos": "7번 C",
+              "name": "Realmuto",
+              "note": ""
+            },
+            {
+              "pos": "8번 CF",
+              "name": "Varsho",
+              "note": ""
+            },
+            {
+              "pos": "9번 LF",
+              "name": "Crawford",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Sanchez",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Wheeler",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Luzardo",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Nola",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Painter",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Duran",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "WSH",
+          "batting": [
+            {
+              "pos": "1번 DH",
+              "name": "Wood",
+              "note": ""
+            },
+            {
+              "pos": "2번 LF",
+              "name": "Lile",
+              "note": ""
+            },
+            {
+              "pos": "3번 RF",
+              "name": "Crews",
+              "note": ""
+            },
+            {
+              "pos": "4번 2B",
+              "name": "Abrams",
+              "note": ""
+            },
+            {
+              "pos": "5번 1B",
+              "name": "Chaparro",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "House",
+              "note": ""
+            },
+            {
+              "pos": "7번 C",
+              "name": "Ruiz",
+              "note": ""
+            },
+            {
+              "pos": "8번 CF",
+              "name": "Young",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Nunez",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Cavalli",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Pivetta",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Alvarez",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Early",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Irvin",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Puk 미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "CHC",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "Crow-Armstrong",
+              "note": ""
+            },
+            {
+              "pos": "2번 RF",
+              "name": "Sato",
+              "note": ""
+            },
+            {
+              "pos": "3번 3B",
+              "name": "Bregman",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "Busch",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Hoerner",
+              "note": ""
+            },
+            {
+              "pos": "6번 SS",
+              "name": "Swanson",
+              "note": ""
+            },
+            {
+              "pos": "7번 DH",
+              "name": "Ramirez",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "Amaya",
+              "note": ""
+            },
+            {
+              "pos": "9번 LF",
+              "name": "Shaw",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Rogers",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Steele",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Cabrera",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Itoh",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Garrett",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Palencia",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "CIN",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "Jorge",
+              "note": ""
+            },
+            {
+              "pos": "2번 SS",
+              "name": "De La Cruz",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "Stewart",
+              "note": ""
+            },
+            {
+              "pos": "4번 LF",
+              "name": "Bleday",
+              "note": ""
+            },
+            {
+              "pos": "5번 C",
+              "name": "Stephenson",
+              "note": ""
+            },
+            {
+              "pos": "6번 DH",
+              "name": "Steer",
+              "note": ""
+            },
+            {
+              "pos": "7번 RF",
+              "name": "Rodriguez",
+              "note": ""
+            },
+            {
+              "pos": "8번 3B",
+              "name": "Cabrera",
+              "note": ""
+            },
+            {
+              "pos": "9번 2B",
+              "name": "McLain",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Greene",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Lodolo",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Abbott",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Singer",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "MIL",
+          "batting": [
+            {
+              "pos": "1번 LF",
+              "name": "Chourio",
+              "note": ""
+            },
+            {
+              "pos": "2번 2B",
+              "name": "Turang",
+              "note": ""
+            },
+            {
+              "pos": "3번 C",
+              "name": "Contreras",
+              "note": ""
+            },
+            {
+              "pos": "4번 DH",
+              "name": "Yelich",
+              "note": ""
+            },
+            {
+              "pos": "5번 1B",
+              "name": "Vaughn",
+              "note": ""
+            },
+            {
+              "pos": "6번 CF",
+              "name": "Mitchell",
+              "note": ""
+            },
+            {
+              "pos": "7번 SS",
+              "name": "Pratt",
+              "note": ""
+            },
+            {
+              "pos": "8번 RF",
+              "name": "Frelick",
+              "note": ""
+            },
+            {
+              "pos": "9번 3B",
+              "name": "Ortiz",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Misiorowski",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Henderson",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Soroka",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Harrison",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Sproat",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Megill",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "PIT",
+          "batting": [
+            {
+              "pos": "1번 SS",
+              "name": "Griffin",
+              "note": ""
+            },
+            {
+              "pos": "2번 CF",
+              "name": "Cruz",
+              "note": ""
+            },
+            {
+              "pos": "3번 LF",
+              "name": "Reynolds",
+              "note": ""
+            },
+            {
+              "pos": "4번 DH",
+              "name": "O'Hearn",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Gonzales",
+              "note": ""
+            },
+            {
+              "pos": "6번 1B",
+              "name": "Horwitz",
+              "note": ""
+            },
+            {
+              "pos": "7번 RF",
+              "name": "Valdez",
+              "note": ""
+            },
+            {
+              "pos": "8번 3B",
+              "name": "Gonzalez",
+              "note": ""
+            },
+            {
+              "pos": "9번 C",
+              "name": "Flores",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Skenes",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Jones",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Ashcraft",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Keller",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Chandler",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Montgomery",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "STL",
+          "batting": [
+            {
+              "pos": "1번 2B",
+              "name": "Wetherholt",
+              "note": ""
+            },
+            {
+              "pos": "2번 DH",
+              "name": "Herrera",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "Burleson",
+              "note": ""
+            },
+            {
+              "pos": "4번 RF",
+              "name": "Walker",
+              "note": ""
+            },
+            {
+              "pos": "5번 C",
+              "name": "Bernal",
+              "note": ""
+            },
+            {
+              "pos": "6번 LF",
+              "name": "Baez",
+              "note": ""
+            },
+            {
+              "pos": "7번 3B",
+              "name": "Saggese",
+              "note": ""
+            },
+            {
+              "pos": "8번 CF",
+              "name": "Church",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Winn",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Liberatore",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Pallante",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "McGreevy",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "ARI",
+          "batting": [
+            {
+              "pos": "1번 DH",
+              "name": "Nootbaar",
+              "note": ""
+            },
+            {
+              "pos": "2번 2B",
+              "name": "Marte",
+              "note": ""
+            },
+            {
+              "pos": "3번 C",
+              "name": "Moreno",
+              "note": ""
+            },
+            {
+              "pos": "4번 SS",
+              "name": "Perdomo",
+              "note": ""
+            },
+            {
+              "pos": "5번 RF",
+              "name": "Carroll",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "Arenado",
+              "note": ""
+            },
+            {
+              "pos": "7번 CF",
+              "name": "Lawlar",
+              "note": ""
+            },
+            {
+              "pos": "8번 1B",
+              "name": "Fernandez",
+              "note": ""
+            },
+            {
+              "pos": "9번 LF",
+              "name": "Waldschmidt",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Burnes",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Rodriguez",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Pfaadt",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Kelly",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Nelson",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Martinez",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "COL",
+          "batting": [
+            {
+              "pos": "1번 LF",
+              "name": "McCarthy",
+              "note": ""
+            },
+            {
+              "pos": "2번 CF",
+              "name": "Carrigg",
+              "note": ""
+            },
+            {
+              "pos": "3번 C",
+              "name": "Goodman",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "Rumfield",
+              "note": ""
+            },
+            {
+              "pos": "5번 2B",
+              "name": "Norby",
+              "note": ""
+            },
+            {
+              "pos": "6번 RF",
+              "name": "Moniak",
+              "note": ""
+            },
+            {
+              "pos": "7번 3B",
+              "name": "Karros",
+              "note": ""
+            },
+            {
+              "pos": "8번 DH",
+              "name": "Amador",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "Tovar",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Castillo",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Martin",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Peterson",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Sandoval",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Dollander",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "LAD",
+          "batting": [
+            {
+              "pos": "1번 DH",
+              "name": "Ohtani",
+              "note": ""
+            },
+            {
+              "pos": "2번 SS",
+              "name": "Betts",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "Freeman",
+              "note": ""
+            },
+            {
+              "pos": "4번 RF",
+              "name": "Tucker",
+              "note": ""
+            },
+            {
+              "pos": "5번 CF",
+              "name": "Pages",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "Muncy",
+              "note": ""
+            },
+            {
+              "pos": "7번 C",
+              "name": "Smith",
+              "note": ""
+            },
+            {
+              "pos": "8번 LF",
+              "name": "De La Paula",
+              "note": ""
+            },
+            {
+              "pos": "9번 2B",
+              "name": "Edman",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Yamamoto",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Snell",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Glasnow",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Ohtani",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Sasaki",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Diaz",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "SD",
+          "batting": [
+            {
+              "pos": "1번 SS",
+              "name": "Tatis Jr.",
+              "note": ""
+            },
+            {
+              "pos": "2번 RF",
+              "name": "Suzuki",
+              "note": ""
+            },
+            {
+              "pos": "3번 CF",
+              "name": "Merrill",
+              "note": ""
+            },
+            {
+              "pos": "4번 3B",
+              "name": "Machado",
+              "note": ""
+            },
+            {
+              "pos": "5번 1B",
+              "name": "France",
+              "note": ""
+            },
+            {
+              "pos": "6번 LF",
+              "name": "Duran",
+              "note": ""
+            },
+            {
+              "pos": "7번 DH",
+              "name": "Sheets",
+              "note": ""
+            },
+            {
+              "pos": "8번 2B",
+              "name": "Bogaerts",
+              "note": ""
+            },
+            {
+              "pos": "9번 C",
+              "name": "Salas",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "King",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Bieber",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Vasquez",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Musgrove",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "미확정",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Miller",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        },
+        {
+          "team": "SF",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "Gilbert",
+              "note": ""
+            },
+            {
+              "pos": "2번 1B",
+              "name": "Devers",
+              "note": ""
+            },
+            {
+              "pos": "3번 DH",
+              "name": "Eldridge",
+              "note": ""
+            },
+            {
+              "pos": "4번 LF",
+              "name": "Schmitt",
+              "note": ""
+            },
+            {
+              "pos": "5번 RF",
+              "name": "Lee Jung-Hoo",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "Chapman",
+              "note": ""
+            },
+            {
+              "pos": "7번 SS",
+              "name": "Adames",
+              "note": ""
+            },
+            {
+              "pos": "8번 2B",
+              "name": "Mayer",
+              "note": ""
+            },
+            {
+              "pos": "9번 C",
+              "name": "Susac",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "Webb",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Roupp",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Houser",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Molina",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "Wilkinson",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "Jansen",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "직장폐쇄로 선수 거래 동결 중 (2026-12-15 기준)"
+          ]
+        }
+      ],
+      "note": "직장폐쇄로 선수 거래가 동결된 상태입니다. 공식 발표 기준, 출처 링크는 표시하지 않습니다."
+    },
+    "npb": {
+      "signed": [
+        {
+          "name": "모리시타 마사토",
+          "detail": "히로시마 → 소프트뱅크 · 4년 20억엔 초과"
+        },
+        {
+          "name": "도코다 히로키",
+          "detail": "히로시마 잔류 · 4년 12억엔"
+        },
+        {
+          "name": "사카쿠라 쇼고",
+          "detail": "히로시마 → 지바롯데 · 5년"
+        },
+        {
+          "name": "고지마 가즈야",
+          "detail": "지바롯데 → 한신 · 4년 10억엔"
+        },
+        {
+          "name": "나카가와 게이타",
+          "detail": "오릭스 → 한신 · 4년 10억엔"
+        },
+        {
+          "name": "무네 유마",
+          "detail": "오릭스 → DeNA · 4년 6억엔"
+        },
+        {
+          "name": "가미바야시 세이지",
+          "detail": "주니치 → 한신 · 3년 4억엔"
+        },
+        {
+          "name": "오타 히카루",
+          "detail": "라쿠텐 → 히로시마 · 4년"
+        },
+        {
+          "name": "다카하시 고나",
+          "detail": "세이부 → 애리조나(MLB) · 1년 $3M"
+        },
+        {
+          "name": "도바시라 야스타카",
+          "detail": "DeNA → 오릭스 · 복수년"
+        },
+        {
+          "name": "사토 데루아키",
+          "detail": "한신 → 컵스(포스팅) · 6년 $120M"
+        },
+        {
+          "name": "다이라 가이마",
+          "detail": "세이부 → 토론토(포스팅) · 5년 $80M"
+        },
+        {
+          "name": "이토 히로미",
+          "detail": "닛폰햄 → 컵스(포스팅) · 1년+옵션"
+        }
+      ],
+      "unsigned": [],
+      "lineups": [
+        {
+          "team": "요미우리",
+          "batting": [
+            {
+              "pos": "1번 2B",
+              "name": "우라타 슌스케",
+              "note": ""
+            },
+            {
+              "pos": "2번 LF",
+              "name": "마츠모토 고",
+              "note": ""
+            },
+            {
+              "pos": "3번 SS",
+              "name": "이즈미구치 유타",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "보비 달벡",
+              "note": ""
+            },
+            {
+              "pos": "5번 C",
+              "name": "오시로 다쿠미",
+              "note": ""
+            },
+            {
+              "pos": "6번 RF",
+              "name": "트레이 캐비지",
+              "note": ""
+            },
+            {
+              "pos": "7번 CF",
+              "name": "사사키 슌스케",
+              "note": ""
+            },
+            {
+              "pos": "8번 3B",
+              "name": "사카모토 하야토",
+              "note": ""
+            },
+            {
+              "pos": "9번 DH",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "이노우에 하루토",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다케마루 가즈키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "도고 쇼세이",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "오가사와라 신노스케",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다나카 마사히로",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "라이델 마르티네스",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "가이 다쿠야 라쿠텐 이적, 외국인 선발 미확정"
+          ]
+        },
+        {
+          "team": "한신",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "지카모토 고지",
+              "note": ""
+            },
+            {
+              "pos": "2번 2B",
+              "name": "나카노 다쿠무",
+              "note": ""
+            },
+            {
+              "pos": "3번 RF",
+              "name": "모리시타 쇼타",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "오야마 유사쿠",
+              "note": ""
+            },
+            {
+              "pos": "5번 LF",
+              "name": "가미바야시 세이지",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "나카가와 게이타",
+              "note": ""
+            },
+            {
+              "pos": "7번 C",
+              "name": "사카모토 세이시로",
+              "note": ""
+            },
+            {
+              "pos": "8번 SS",
+              "name": "다카테라 노조무",
+              "note": ""
+            },
+            {
+              "pos": "9번 DH",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "무라카미 쇼키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다카하시 하루토",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "사이키 히로토",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "오타케 고타로",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "고지마 가즈야",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "라파엘 도리스",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "사토 컵스 이적, FA 3명 영입"
+          ]
+        },
+        {
+          "team": "DeNA",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "와타라이 류키",
+              "note": ""
+            },
+            {
+              "pos": "2번 2B",
+              "name": "마키 슈고",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "쓰쓰고 요시토모",
+              "note": ""
+            },
+            {
+              "pos": "4번 RF",
+              "name": "헤랄 엔카르나시온",
+              "note": ""
+            },
+            {
+              "pos": "5번 LF",
+              "name": "사노 게이타",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "무네 유마",
+              "note": ""
+            },
+            {
+              "pos": "7번 C",
+              "name": "마쓰오 시온",
+              "note": ""
+            },
+            {
+              "pos": "8번 SS",
+              "name": "하야시 다쿠마",
+              "note": ""
+            },
+            {
+              "pos": "9번 DH",
+              "name": "미야자키 도시로",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "아즈마 가쓰키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "이시다 유타로",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다이라 겐타로",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "오가타 다쿠토",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "시노키 겐타로",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "숀 레이놀즈",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "무네 FA 영입, 도바시라 이탈"
+          ]
+        },
+        {
+          "team": "히로시마",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "오모리 호",
+              "note": ""
+            },
+            {
+              "pos": "2번 2B",
+              "name": "기쿠치 료스케",
+              "note": ""
+            },
+            {
+              "pos": "3번 3B",
+              "name": "사사키 다이",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "엘레후리스 몬테로",
+              "note": ""
+            },
+            {
+              "pos": "5번 LF",
+              "name": "아키야마 쇼고",
+              "note": ""
+            },
+            {
+              "pos": "6번 RF",
+              "name": "나카무라 쇼세이",
+              "note": ""
+            },
+            {
+              "pos": "7번 C",
+              "name": "오타 히카루",
+              "note": ""
+            },
+            {
+              "pos": "8번 SS",
+              "name": "가쓰다 나루",
+              "note": ""
+            },
+            {
+              "pos": "9번 DH",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "도코다 히로키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "구리바야시 료지",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "오카모토 슌",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "모리 쇼헤이",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "히가시하마 나오",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "모리우라 다이스케",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "모리시타·사카쿠라 이탈, 오타 영입"
+          ]
+        },
+        {
+          "team": "주니치",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "오카바야시 유키",
+              "note": ""
+            },
+            {
+              "pos": "2번 SS",
+              "name": "무라마쓰 가이토",
+              "note": ""
+            },
+            {
+              "pos": "3번 LF",
+              "name": "호소카와 세이야",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "미겔 사노",
+              "note": ""
+            },
+            {
+              "pos": "5번 RF",
+              "name": "라이언 워드",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "이시카와 다쿠야",
+              "note": ""
+            },
+            {
+              "pos": "7번 2B",
+              "name": "후쿠나가 유키",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "이시이 유타",
+              "note": ""
+            },
+            {
+              "pos": "9번 DH",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "다카하시 히로토",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "가네마루 유메토",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "야나기 유야",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "오노 유다이",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "카일 뮬러",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "마쓰야마 신야",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "가미바야시 한신 이적, 워드 영입"
+          ]
+        },
+        {
+          "team": "야쿠르트",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "이와타 유키히로",
+              "note": ""
+            },
+            {
+              "pos": "2번 SS",
+              "name": "나가오카 히데키",
+              "note": ""
+            },
+            {
+              "pos": "3번 RF",
+              "name": "마스다 슈",
+              "note": ""
+            },
+            {
+              "pos": "4번 LF",
+              "name": "도밍고 산타나",
+              "note": ""
+            },
+            {
+              "pos": "5번 1B",
+              "name": "호세 오스나",
+              "note": ""
+            },
+            {
+              "pos": "6번 2B",
+              "name": "우치야마 소마",
+              "note": ""
+            },
+            {
+              "pos": "7번 3B",
+              "name": "다케오카 류세이",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "고가 유다이",
+              "note": ""
+            },
+            {
+              "pos": "9번 DH",
+              "name": "마루야마 가즈야",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "야마노 다이치",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "오쿠가와 야스노부",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "요시무라 고지로",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "마쓰모토 겐고",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다카하시 게이지",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "미확정",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "오스나·산타나 잔류, 신외국인 투수 영입"
+          ]
+        },
+        {
+          "team": "소프트뱅크",
+          "batting": [
+            {
+              "pos": "1번 1B",
+              "name": "마사키 도모야",
+              "note": ""
+            },
+            {
+              "pos": "2번 CF",
+              "name": "슈토 우쿄",
+              "note": ""
+            },
+            {
+              "pos": "3번 LF",
+              "name": "곤도 겐스케",
+              "note": ""
+            },
+            {
+              "pos": "4번 3B",
+              "name": "구리하라 료야",
+              "note": ""
+            },
+            {
+              "pos": "5번 DH",
+              "name": "야나기타 유키",
+              "note": ""
+            },
+            {
+              "pos": "6번 RF",
+              "name": "야나기마치 다쓰",
+              "note": ""
+            },
+            {
+              "pos": "7번 2B",
+              "name": "마키하라 다이세이",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "야마모토 유다이",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "쇼지 유다이",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "모리시타 마사토",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "오쓰 료스케",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "우와사와 나오유키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "마쓰모토 하루",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "마에다 유고",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "스기야마 가즈키",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "모리시타 FA 영입"
+          ]
+        },
+        {
+          "team": "닛폰햄",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "이소바타 료타",
+              "note": ""
+            },
+            {
+              "pos": "2번 SS",
+              "name": "미즈노 다쓰키",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "기요미야 고타로",
+              "note": ""
+            },
+            {
+              "pos": "4번 DH",
+              "name": "프란밀 레이예스",
+              "note": ""
+            },
+            {
+              "pos": "5번 RF",
+              "name": "만나미 주세이",
+              "note": ""
+            },
+            {
+              "pos": "6번 3B",
+              "name": "군지 유야",
+              "note": ""
+            },
+            {
+              "pos": "7번 LF",
+              "name": "노무라 유키",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "다미야 유아",
+              "note": ""
+            },
+            {
+              "pos": "9번 2B",
+              "name": "나라마 다이키",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "다쓰 고타",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "기타야마 고키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "가토 다카유키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "아리하라 고헤이",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "호소노 하루키",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "야나가와 다이세이",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "이토 컵스 이적, 레이예스 잔류"
+          ]
+        },
+        {
+          "team": "오릭스",
+          "batting": [
+            {
+              "pos": "1번 CF",
+              "name": "와타나베 하루토",
+              "note": ""
+            },
+            {
+              "pos": "2번 2B",
+              "name": "오타 료",
+              "note": ""
+            },
+            {
+              "pos": "3번 LF",
+              "name": "니시카와 료마",
+              "note": ""
+            },
+            {
+              "pos": "4번 SS",
+              "name": "구레바야시 고타로",
+              "note": ""
+            },
+            {
+              "pos": "5번 DH",
+              "name": "모리 도모야",
+              "note": ""
+            },
+            {
+              "pos": "6번 1B",
+              "name": "야마나카 료마",
+              "note": ""
+            },
+            {
+              "pos": "7번 RF",
+              "name": "기다 료토",
+              "note": ""
+            },
+            {
+              "pos": "8번 3B",
+              "name": "노구치 도모야",
+              "note": ""
+            },
+            {
+              "pos": "9번 C",
+              "name": "와카쓰키 겐야",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "안데르손 에스피노자",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "구리 아렌",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다카시마 다이토",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다지마 다이키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "후지나미 신타로",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "안드레스 마차도",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "무네·나카가와 이탈, 도바시라 영입"
+          ]
+        },
+        {
+          "team": "라쿠텐",
+          "batting": [
+            {
+              "pos": "1번 LF",
+              "name": "나카시마 다이스케",
+              "note": ""
+            },
+            {
+              "pos": "2번 SS",
+              "name": "무네야마 루이",
+              "note": ""
+            },
+            {
+              "pos": "3번 CF",
+              "name": "다쓰미 료스케",
+              "note": ""
+            },
+            {
+              "pos": "4번 DH",
+              "name": "로우디 텔레즈",
+              "note": ""
+            },
+            {
+              "pos": "5번 RF",
+              "name": "카슨 맥커스커",
+              "note": ""
+            },
+            {
+              "pos": "6번 1B",
+              "name": "네프탈리 소토",
+              "note": ""
+            },
+            {
+              "pos": "7번 2B",
+              "name": "무라바야시 이쓰키",
+              "note": ""
+            },
+            {
+              "pos": "8번 3B",
+              "name": "구로카와 후미야",
+              "note": ""
+            },
+            {
+              "pos": "9번 C",
+              "name": "가이 다쿠야",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "쇼지 고세이",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "하야카와 다카히사",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "고샤 이쓰키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다키나카 료타",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "마에다 겐타",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "후지히라 쇼마",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "오타 이탈, 가이 영입, 텔레즈·소토 영입"
+          ]
+        },
+        {
+          "team": "세이부",
+          "batting": [
+            {
+              "pos": "1번 2B",
+              "name": "다키자와 나쓰오",
+              "note": ""
+            },
+            {
+              "pos": "2번 CF",
+              "name": "니시카와 마나야",
+              "note": ""
+            },
+            {
+              "pos": "3번 3B",
+              "name": "와타나베 세이야",
+              "note": ""
+            },
+            {
+              "pos": "4번 1B",
+              "name": "타일러 네빈",
+              "note": ""
+            },
+            {
+              "pos": "5번 RF",
+              "name": "알렉산더 카나리오",
+              "note": ""
+            },
+            {
+              "pos": "6번 DH",
+              "name": "린안커",
+              "note": ""
+            },
+            {
+              "pos": "7번 LF",
+              "name": "하세가와 신야",
+              "note": ""
+            },
+            {
+              "pos": "8번 C",
+              "name": "고지마 다이카",
+              "note": ""
+            },
+            {
+              "pos": "9번 SS",
+              "name": "겐다 소스케",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "스미다 지히로",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다케우치 나쓰키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "와타나베 유타로",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "스가이 신야",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "시노하라 히비키",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "가이노 히로시",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "다이라·다카하시 MLB 이적"
+          ]
+        },
+        {
+          "team": "지바롯데",
+          "batting": [
+            {
+              "pos": "1번 RF",
+              "name": "후지와라 교타",
+              "note": ""
+            },
+            {
+              "pos": "2번 LF",
+              "name": "니시카와 미쇼",
+              "note": ""
+            },
+            {
+              "pos": "3번 1B",
+              "name": "사카쿠라 쇼고",
+              "note": ""
+            },
+            {
+              "pos": "4번 DH",
+              "name": "야마구치 고키",
+              "note": ""
+            },
+            {
+              "pos": "5번 C",
+              "name": "사토 도시야",
+              "note": ""
+            },
+            {
+              "pos": "6번 SS",
+              "name": "고조노 가이토",
+              "note": ""
+            },
+            {
+              "pos": "7번 3B",
+              "name": "데라치 류세이",
+              "note": ""
+            },
+            {
+              "pos": "8번 2B",
+              "name": "오가와 류세이",
+              "note": ""
+            },
+            {
+              "pos": "9번 CF",
+              "name": "다카베 아키토",
+              "note": ""
+            }
+          ],
+          "pitching": [
+            {
+              "pos": "선발",
+              "name": "안드레 잭슨",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "조이 루케시",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "크리스 패댁",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "다네이치 아쓰키",
+              "note": ""
+            },
+            {
+              "pos": "선발",
+              "name": "모리 가이토",
+              "note": ""
+            },
+            {
+              "pos": "마무리",
+              "name": "요코야마 리쿠토",
+              "note": ""
+            }
+          ],
+          "moves": [
+            "사카쿠라 FA 영입, 고지마 이탈"
+          ]
+        }
+      ],
+      "note": "FA 선언 10명 전원 거취 확정. 공식 발표 기준, 출처 링크는 표시하지 않습니다."
+    }
+  }
 }

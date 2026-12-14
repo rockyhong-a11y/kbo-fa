@@ -8,7 +8,11 @@
 <style>
 *{box-sizing:border-box}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;margin:0;background:#eef1f4;color:#101828}
-main{max-width:768px;margin:0 auto;padding:16px 16px 40px}
+main{max-width:768px;margin:0 auto;padding:16px 16px 96px}
+.bottomTabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;background:#fff;border-top:1px solid #d9e0e8;padding-bottom:env(safe-area-inset-bottom)}
+body.dark .bottomTabs{background:#151d28;border-top-color:#263650}
+.bottomTabs button{flex:1;padding:14px 0;background:none;border:0;font-size:17px;font-weight:800;color:#94a3b8;cursor:pointer}
+.bottomTabs button.active{color:#0b6e4f;box-shadow:inset 0 3px 0 #0b6e4f}
 .themeBtn{position:fixed;top:14px;right:14px;z-index:10;width:46px;height:46px;border-radius:50%;border:1px solid #d9e0e8;background:#fff;font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.15)}
 body.dark .themeBtn{background:#151d28;border-color:#263650}
 .score{background:#101828;color:#fff;border-radius:14px;padding:20px;margin-bottom:14px}
@@ -93,10 +97,12 @@ body.dark .pos{color:#2fbf8f}
 </div>
 <p class="note" id="note"></p>
 </main>
+<nav class="bottomTabs"><button id="leagueKbo" class="active">KBO</button><button id="leagueMlb">MLB</button><button id="leagueNpb">NPB</button></nav>
 <script>
-var DATA=null,currentTeam=0;
-var TEAM_COLORS_LIGHT={'LG':'#a50034','한화':'#e64a00','SSG':'#ce0e2d','삼성':'#074ca1','KT':'#111111','두산':'#131230','KIA':'#d90429','롯데':'#041e42','NC':'#315288','키움':'#570514'};
-var TEAM_COLORS_DARK={'LG':'#ff5c8a','한화':'#ff8a3d','SSG':'#ff5a76','삼성':'#5aa9ff','KT':'#f8fafc','두산':'#a5b4fc','KIA':'#ff6b6b','롯데':'#7dd3fc','NC':'#93c5fd','키움':'#f0abfc'};
+var DATA=null,currentTeam=0,currentLeague='kbo';
+function leagueData(){return currentLeague==='kbo'?DATA:DATA.leagues[currentLeague];}
+var TEAM_COLORS_LIGHT={'LAD':'#005a9c','NYY':'#132448','NYM':'#ff5910','BOS':'#bd3039','CHC':'#0e3386','요미우리':'#f97709','한신':'#000000','소프트뱅크':'#f5c400','LG':'#a50034','한화':'#e64a00','SSG':'#ce0e2d','삼성':'#074ca1','KT':'#111111','두산':'#131230','KIA':'#d90429','롯데':'#041e42','NC':'#315288','키움':'#570514'};
+var TEAM_COLORS_DARK={'LAD':'#60a5fa','NYY':'#93c5fd','NYM':'#fb923c','BOS':'#f87171','CHC':'#93c5fd','요미우리':'#fb923c','한신':'#f8fafc','소프트뱅크':'#fde047','LG':'#ff5c8a','한화':'#ff8a3d','SSG':'#ff5a76','삼성':'#5aa9ff','KT':'#f8fafc','두산':'#a5b4fc','KIA':'#ff6b6b','롯데':'#7dd3fc','NC':'#93c5fd','키움':'#f0abfc'};
 function teamColor(tm){return (document.body.classList.contains('dark')?TEAM_COLORS_DARK:TEAM_COLORS_LIGHT)[tm]||'#0b6e4f';}
 var TEAM_COLORS=TEAM_COLORS_LIGHT;
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
@@ -113,14 +119,14 @@ function renderList(id,items,q){
 function render(){
   if(!DATA)return;
   var q=document.getElementById('search').value.trim();
-  renderList('signed',DATA.signed,q);renderList('unsigned',DATA.unsigned,q);renderList('optout',DATA.optout,q);
+  var L=leagueData();renderList('signed',L.signed,q);renderList('unsigned',L.unsigned,q);renderList('optout',L.optout||[],q);
 }
 function renderLineup(){
-  if(!DATA||!DATA.lineups||!DATA.lineups.length){document.getElementById('lineupBody').innerHTML='<section>라인업 데이터를 준비 중입니다.</section>';return;}
-  document.getElementById('teams').innerHTML=DATA.lineups.map(function(t,i){
+  if(!DATA||!leagueData().lineups||!leagueData().lineups.length){document.getElementById('lineupBody').innerHTML='<section>라인업 데이터를 준비 중입니다.</section>';return;}
+  document.getElementById('teams').innerHTML=leagueData().lineups.map(function(t,i){
     var c=teamColor(t.team);
     return '<button class="team'+(i===currentTeam?' active':'')+'" data-i="'+i+'" style="color:'+(i===currentTeam?'#fff':c)+';font-weight:700">'+esc(t.team)+'</button>';}).join('');
-  var t=DATA.lineups[currentTeam];
+  var t=leagueData().lineups[currentTeam];
   function rows(items){return items.map(function(p){
     return '<li><span><span class="pos">'+esc(p.pos)+'</span> <strong>'+esc(p.name)+'</strong></span><span class="detail">'+esc(p.note||'')+'</span></li>';}).join('');}
   var coords={LF:[22,32],CF:[50,22],RF:[78,32],SS:[38,52],'2B':[62,52],'3B':[31,68],'1B':[69,68],C:[50,85],DH:[88,90]};
@@ -157,8 +163,29 @@ fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)th
   document.getElementById('compStatus').textContent=d.compensation.status;
   document.getElementById('compDetail').textContent=d.compensation.detail;
   document.getElementById('note').textContent=d.note+' 외국인 계약·방출·FA·군 전역을 반영한 예상 라인업이며, 미확정 요소는 미확정으로 표시합니다.';
-  render();
+  renderLeague();
 }).catch(function(){document.getElementById('checked').textContent='데이터를 불러오지 못했습니다.';});
+function renderLeague(){
+  if(!DATA)return;
+  var L=leagueData(),total=L.signed.length+L.unsigned.length;
+  document.getElementById('signedCount').textContent=L.signed.length;
+  document.querySelector('.score .big').childNodes[1].textContent=' / '+total+' ';
+  document.getElementById('scoreSub').textContent='계약 완료 '+L.signed.length+'명 · 미계약 '+L.unsigned.length+'명';
+  document.getElementById('progress').style.width=(total?L.signed.length/total*100:0)+'%';
+  document.getElementById('signedTitle').textContent=L.signed.length+'명';
+  document.getElementById('unsignedTitle').textContent=L.unsigned.length+'명';
+  document.querySelector('.comp').style.display=currentLeague==='kbo'?'':'none';
+  document.getElementById('optout').parentElement.style.display=(L.optout&&L.optout.length)?'':'none';
+  if(currentLeague==='kbo'&&DATA.summary){document.getElementById('stayed').textContent=DATA.summary.stayed+'명';document.getElementById('moved').textContent=DATA.summary.moved+'명';document.getElementById('totalAmount').textContent=DATA.summary.totalAmountText;}
+  else{document.getElementById('stayed').textContent=L.signed.length+'명';document.getElementById('moved').textContent=L.unsigned.length+'명';document.getElementById('totalAmount').textContent=currentLeague.toUpperCase();}
+  document.querySelectorAll('.score .grid span')[0].textContent=currentLeague==='kbo'?'잔류':'계약 완료';
+  document.querySelectorAll('.score .grid span')[1].textContent=currentLeague==='kbo'?'이적':'미계약';
+  document.querySelectorAll('.score .grid span')[2].textContent=currentLeague==='kbo'?'발표 총액 합계':'리그';
+  document.getElementById('note').textContent=(L.note||DATA.note)+' 외국인 계약·방출·FA·군 전역을 반영한 예상 라인업이며, 미확정 요소는 미확정으로 표시합니다.';
+  ['Kbo','Mlb','Npb'].forEach(function(x){document.getElementById('league'+x).className=(currentLeague===x.toLowerCase()?'active':'');});
+  render();renderLineup();
+}
+['Kbo','Mlb','Npb'].forEach(function(x){document.getElementById('league'+x).addEventListener('click',function(){currentLeague=x.toLowerCase();currentTeam=0;renderLeague();window.scrollTo(0,0);});});
 document.getElementById('search').addEventListener('input',render);
 if(localStorage.getItem('kbofa-theme')!=='light')document.body.classList.add('dark');
 document.getElementById('themeBtn').addEventListener('click',function(){
