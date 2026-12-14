@@ -95,14 +95,17 @@ body.dark .pos{color:#2fbf8f}
 </main>
 <script>
 var DATA=null,currentTeam=0;
-var TEAM_COLORS={'LG':'#a50034','한화':'#fc4e00','SSG':'#ce0e2d','삼성':'#074ca1','KT':'#000000','두산':'#131230','KIA':'#ea0029','롯데':'#041e42','NC':'#315288','키움':'#570514'};
+var TEAM_COLORS_LIGHT={'LG':'#a50034','한화':'#e64a00','SSG':'#ce0e2d','삼성':'#074ca1','KT':'#111111','두산':'#131230','KIA':'#d90429','롯데':'#041e42','NC':'#315288','키움':'#570514'};
+var TEAM_COLORS_DARK={'LG':'#ff5c8a','한화':'#ff8a3d','SSG':'#ff5a76','삼성':'#5aa9ff','KT':'#f8fafc','두산':'#a5b4fc','KIA':'#ff6b6b','롯데':'#7dd3fc','NC':'#93c5fd','키움':'#f0abfc'};
+function teamColor(tm){return (document.body.classList.contains('dark')?TEAM_COLORS_DARK:TEAM_COLORS_LIGHT)[tm]||'#0b6e4f';}
+var TEAM_COLORS=TEAM_COLORS_LIGHT;
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function renderList(id,items,q){
   var shown=items.filter(function(p){return !q||p.name.indexOf(q)!==-1||p.detail.indexOf(q)!==-1;});
   document.getElementById(id).innerHTML=shown.length?shown.map(function(p){
     var det=esc(p.detail);
-    Object.keys(TEAM_COLORS).forEach(function(tm){
-      det=det.split(tm).join('<span style="color:'+TEAM_COLORS[tm]+';font-weight:700">'+tm+'</span>');
+    Object.keys(TEAM_COLORS_LIGHT).forEach(function(tm){
+      det=det.split(tm).join('<span style="color:'+teamColor(tm)+';font-weight:700">'+tm+'</span>');
     });
     return '<li><strong>'+esc(p.name)+'</strong><span class="detail">'+det+'</span></li>';}).join('')
     :'<li>검색 결과가 없습니다.</li>';
@@ -115,7 +118,7 @@ function render(){
 function renderLineup(){
   if(!DATA||!DATA.lineups||!DATA.lineups.length){document.getElementById('lineupBody').innerHTML='<section>라인업 데이터를 준비 중입니다.</section>';return;}
   document.getElementById('teams').innerHTML=DATA.lineups.map(function(t,i){
-    var c=TEAM_COLORS[t.team]||'#0b6e4f';
+    var c=teamColor(t.team);
     return '<button class="team'+(i===currentTeam?' active':'')+'" data-i="'+i+'" style="color:'+(i===currentTeam?'#fff':c)+';font-weight:700">'+esc(t.team)+'</button>';}).join('');
   var t=DATA.lineups[currentTeam];
   function rows(items){return items.map(function(p){
@@ -157,10 +160,10 @@ fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)th
   render();
 }).catch(function(){document.getElementById('checked').textContent='데이터를 불러오지 못했습니다.';});
 document.getElementById('search').addEventListener('input',render);
-if(localStorage.getItem('kbofa-theme')==='dark')document.body.classList.add('dark');
+if(localStorage.getItem('kbofa-theme')!=='light')document.body.classList.add('dark');
 document.getElementById('themeBtn').addEventListener('click',function(){
   var dark=document.body.classList.toggle('dark');
-  localStorage.setItem('kbofa-theme',dark?'dark':'light');
+  localStorage.setItem('kbofa-theme',dark?'dark':'light');render();renderLineup();
 });
 document.getElementById('tabFa').addEventListener('click',function(){showTab(false);});
 document.getElementById('tabLineup').addEventListener('click',function(){showTab(true);});
