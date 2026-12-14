@@ -41,7 +41,9 @@ li:first-child{border-top:0}
 .detail{color:#5b6b7f;text-align:right}
 .note{color:#5b6b7f;font-size:14px;line-height:1.6;text-align:center}
 .search{width:100%;padding:12px 14px;margin-bottom:14px;border-radius:999px;border:1px solid #d9e0e8;background:#fff;font-size:16px}
-.teams{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.teams{margin-bottom:14px}
+.divLabel{font-weight:800;font-size:15px;margin:12px 0 8px}
+.divTeams{display:flex;gap:8px;flex-wrap:wrap}
 .team{padding:8px 14px;border-radius:999px;border:1px solid #d9e0e8;background:#fff;color:#334155;font-size:15px;cursor:pointer}
 .team.active{background:#101828;color:#fff}
 .pos{color:#0b6e4f;font-weight:700;min-width:64px}
@@ -123,9 +125,15 @@ function render(){
 }
 function renderLineup(){
   if(!DATA||!leagueData().lineups||!leagueData().lineups.length){document.getElementById('lineupBody').innerHTML='<section>라인업 데이터를 준비 중입니다.</section>';return;}
-  document.getElementById('teams').innerHTML=leagueData().lineups.map(function(t,i){
-    var c=teamColor(t.team);
-    return '<button class="team'+(i===currentTeam?' active':'')+'" data-i="'+i+'" style="color:'+(i===currentTeam?'#fff':c)+';font-weight:700">'+esc(t.team)+'</button>';}).join('');
+  var DIV_COLORS={'KBO':'#2fbf8f','AL 동부':'#60a5fa','AL 중부':'#f472b6','AL 서부':'#fbbf24','NL 동부':'#a78bfa','NL 중부':'#34d399','NL 서부':'#fb7185','센트럴리그':'#38bdf8','퍼시픽리그':'#facc15'};
+  var groups={},order=[];
+  leagueData().lineups.forEach(function(t,i){var dv=t.division||'';if(!groups[dv]){groups[dv]=[];order.push(dv);}groups[dv].push(i);});
+  document.getElementById('teams').innerHTML=order.map(function(dv){
+    var dc=DIV_COLORS[dv]||'#94a3b8';
+    return '<div class="divLabel" style="color:'+dc+'">'+esc(dv)+'</div><div class="divTeams">'+groups[dv].map(function(i){
+      var t=leagueData().lineups[i],c=teamColor(t.team);
+      return '<button class="team'+(i===currentTeam?' active':'')+'" data-i="'+i+'" style="color:'+(i===currentTeam?'#fff':c)+';font-weight:700">'+esc(t.team)+'</button>';}).join('')+'</div>';
+  }).join('');
   var t=leagueData().lineups[currentTeam];
   function rows(items){return items.map(function(p){
     return '<li><span><span class="pos">'+esc(p.pos)+'</span> <strong>'+esc(p.name)+'</strong></span><span class="detail">'+esc(p.note||'')+'</span></li>';}).join('');}
