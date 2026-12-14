@@ -26,6 +26,14 @@ li:first-child{border-top:0}
 .note{color:#94a3b8;font-size:14px;line-height:1.6}
 .search{width:100%;padding:12px 14px;margin-bottom:16px;border-radius:12px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;font-size:16px}
 .empty{color:#94a3b8;padding:9px 0}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tab{flex:1;padding:12px;border-radius:12px;border:1px solid #334155;background:#1e293b;color:#94a3b8;font-size:16px;font-weight:700;cursor:pointer}
+.tab.active{background:#2563eb;color:#fff;border-color:#2563eb}
+.teams{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.team{padding:8px 14px;border-radius:999px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;font-size:15px;cursor:pointer}
+.team.active{background:#2563eb;color:#fff;border-color:#2563eb}
+.pos{color:#93c5fd;font-weight:700;min-width:64px}
+.moves{color:#cbd5e1;line-height:1.7;font-size:15px}
 @media (max-width:560px){li{flex-direction:column;gap:2px}.detail{text-align:left}}
 </style>
 </head>
@@ -39,12 +47,20 @@ li:first-child{border-top:0}
 <div class="card"><div class="num" id="totalCount">22</div><div class="label">승인 FA</div></div>
 <div class="card"><div class="num" id="totalAmount">-</div><div class="label" id="summaryLabel">발표 최대 총액 합계</div></div>
 </div>
+<div class="tabs"><button class="tab active" id="tabFa">FA 현황</button><button class="tab" id="tabLineup">2027 예상 라인업</button></div>
+<div id="faView">
 <input class="search" id="search" type="search" placeholder="선수 이름 검색" aria-label="선수 이름 검색">
 <section><h2>홍창기 이적 보상 선택</h2><p><span class="pending" id="compStatus">-</span></p><p class="note" id="compDetail"></p></section>
 <section><h2>계약 완료</h2><ul id="signed"></ul></section>
 <section><h2>미계약</h2><ul id="unsigned"></ul></section>
 <section><h2>옵트아웃 FA (승인 22명 밖)</h2><ul id="optout"></ul></section>
 <p class="note" id="note"></p>
+</div>
+<div id="lineupView" style="display:none">
+<div class="teams" id="teams"></div>
+<div id="lineupBody"></div>
+<p class="note">외국인 계약·방출·FA 계약·군 전역을 반영한 예상 라인업입니다. 미확정 요소는 미확정으로 표시합니다.</p>
+</div>
 </main>
 <script>
 var DATA = null;
@@ -97,6 +113,38 @@ fetch('data.json?t=' + Date.now(), {cache:'no-store'})
       '데이터를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.';
   });
 document.getElementById('search').addEventListener('input', render);
+var currentTeam = 0;
+function renderLineup(){
+  if (!DATA || !DATA.lineups || !DATA.lineups.length) {
+    document.getElementById('lineupBody').innerHTML = '<section><p class="note">라인업 데이터를 준비 중입니다.</p></section>';
+    return;
+  }
+  document.getElementById('teams').innerHTML = DATA.lineups.map(function(t,i){
+    return '<button class="team' + (i===currentTeam?' active':'') + '" data-i="' + i + '">' + esc(t.team) + '</button>';
+  }).join('');
+  var t = DATA.lineups[currentTeam];
+  function rows(items){
+    return items.map(function(p){
+      return '<li><span><span class="pos">' + esc(p.pos) + '</span> <strong>' + esc(p.name) + '</strong></span><span class="detail">' + esc(p.note||'') + '</span></li>';
+    }).join('');
+  }
+  document.getElementById('lineupBody').innerHTML =
+    '<section><h2>' + esc(t.team) + ' 타선</h2><ul>' + rows(t.batting) + '</ul></section>' +
+    '<section><h2>' + esc(t.team) + ' 투수</h2><ul>' + rows(t.pitching) + '</ul></section>' +
+    (t.moves && t.moves.length ? '<section><h2>반영 사항</h2><p class="moves">' + t.moves.map(esc).join('<br>') + '</p></section>' : '');
+  Array.prototype.forEach.call(document.querySelectorAll('.team'), function(b){
+    b.addEventListener('click', function(){ currentTeam = +b.getAttribute('data-i'); renderLineup(); });
+  });
+}
+function showTab(lineup){
+  document.getElementById('faView').style.display = lineup ? 'none' : '';
+  document.getElementById('lineupView').style.display = lineup ? '' : 'none';
+  document.getElementById('tabFa').className = 'tab' + (lineup ? '' : ' active');
+  document.getElementById('tabLineup').className = 'tab' + (lineup ? ' active' : '');
+  if (lineup) renderLineup();
+}
+document.getElementById('tabFa').addEventListener('click', function(){ showTab(false); });
+document.getElementById('tabLineup').addEventListener('click', function(){ showTab(true); });
 </script>
 </body>
 </html>
