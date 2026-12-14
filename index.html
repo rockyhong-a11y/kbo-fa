@@ -46,6 +46,7 @@ li:first-child{border-top:0}
 .divTeams{display:flex;gap:8px;flex-wrap:wrap}
 .team{padding:8px 14px;border-radius:999px;border:1px solid #d9e0e8;background:#fff;color:#334155;font-size:15px;cursor:pointer}
 .team.active{background:#101828;color:#fff}
+.logoImg{width:32px;height:32px;object-fit:contain;margin-right:7px;vertical-align:middle;background:rgba(255,255,255,.92);border-radius:50%;padding:2px}
 .logo{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;color:#fff;font-size:11px;font-weight:900;margin-right:7px;vertical-align:middle;border:2px solid rgba(255,255,255,.85);text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .pos{color:#0b6e4f;font-weight:700;min-width:64px}
 .moves{line-height:1.7;font-size:15px}
@@ -112,7 +113,10 @@ function teamColor(tm){
   var h=0;for(var i=0;i<tm.length;i++)h=(h*47+tm.charCodeAt(i)*31)%360;
   return 'hsl('+h+',85%,'+(document.body.classList.contains('dark')?'68%':'38%')+')';
 }
+var TEAM_LOGOS={};
 function teamLogo(tm){
+  if(/^[A-Z]{2,3}$/.test(tm))return '<img class="logoImg" src="https://a.espncdn.com/i/teamlogos/mlb/500/'+tm.toLowerCase()+'.png" alt="'+esc(tm)+' 로고" loading="lazy" onerror="this.style.display=\'none\'">';
+  if(TEAM_LOGOS[tm])return '<img class="logoImg" src="'+TEAM_LOGOS[tm]+'" alt="'+esc(tm)+' 로고" loading="lazy" onerror="this.style.display=\'none\'">';
   var initials=tm.replace(/[^A-Za-z0-9]/g,'').slice(0,3)||tm.slice(0,2);
   return '<span class="logo" style="background:'+teamColor(tm)+'">'+esc(initials)+'</span>';
 }
