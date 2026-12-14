@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KBO FA 계약 현황판</title>
+<meta name="description" content="KBO 승인 FA 22명의 계약 완료·미계약 현황과 홍창기 이적 보상 선택 상태. 공식 발표 기준.">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+main{max-width:880px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:28px;margin:8px 0 4px}
+.sub{color:#94a3b8;margin-bottom:20px}
+.score{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.card{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:16px;flex:1;min-width:140px}
+.num{font-size:34px;font-weight:800;line-height:1.1}
+.label{color:#94a3b8;margin-top:4px}
+section{background:#111c33;border:1px solid #263650;border-radius:14px;padding:16px;margin-bottom:16px}
+h2{font-size:19px;margin:0 0 12px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #263650}
+li:first-child{border-top:0}
+.detail{color:#94a3b8;text-align:right}
+.pending{color:#fbbf24;font-weight:700}
+.note{color:#94a3b8;font-size:14px;line-height:1.6}
+.search{width:100%;padding:12px 14px;margin-bottom:16px;border-radius:12px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;font-size:16px}
+.empty{color:#94a3b8;padding:9px 0}
+@media (max-width:560px){li{flex-direction:column;gap:2px}.detail{text-align:left}}
+</style>
+</head>
+<body>
+<main>
+<h1>⚾ KBO FA 계약 현황판</h1>
+<div class="sub" id="checked">불러오는 중…</div>
+<div class="score">
+<div class="card"><div class="num" id="signedCount">-</div><div class="label">계약 완료</div></div>
+<div class="card"><div class="num" id="unsignedCount">-</div><div class="label">미계약</div></div>
+<div class="card"><div class="num" id="totalCount">22</div><div class="label">승인 FA</div></div>
+<div class="card"><div class="num" id="totalAmount">-</div><div class="label" id="summaryLabel">발표 최대 총액 합계</div></div>
+</div>
+<input class="search" id="search" type="search" placeholder="선수 이름 검색" aria-label="선수 이름 검색">
+<section><h2>홍창기 이적 보상 선택</h2><p><span class="pending" id="compStatus">-</span></p><p class="note" id="compDetail"></p></section>
+<section><h2>계약 완료</h2><ul id="signed"></ul></section>
+<section><h2>미계약</h2><ul id="unsigned"></ul></section>
+<section><h2>옵트아웃 FA (승인 22명 밖)</h2><ul id="optout"></ul></section>
+<p class="note" id="note"></p>
+</main>
+<script>
+var DATA = null;
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+function renderList(id, items, query){
+  var shown = items.filter(function(p){
+    return !query || p.name.indexOf(query) !== -1 || p.detail.indexOf(query) !== -1;
+  });
+  document.getElementById(id).innerHTML = shown.length
+    ? shown.map(function(p){
+        return '<li><strong>' + esc(p.name) + '</strong><span class="detail">' + esc(p.detail) + '</span></li>';
+      }).join('')
+    : '<li class="empty">검색 결과가 없습니다.</li>';
+}
+function render(){
+  if (!DATA) return;
+  var q = document.getElementById('search').value.trim();
+  renderList('signed', DATA.signed, q);
+  renderList('unsigned', DATA.unsigned, q);
+  renderList('optout', DATA.optout, q);
+}
+fetch('data.json?t=' + Date.now(), {cache:'no-store'})
+  .then(function(r){
+    if (!r.ok) throw new Error('load failed');
+    return r.json();
+  })
+  .then(function(d){
+    DATA = d;
+    document.getElementById('checked').textContent =
+      '마지막 확인: ' + d.checkedAt.replace('T',' ').slice(0,16) + ' KST · 공식 발표 기준';
+    document.getElementById('signedCount').textContent = d.signed.length;
+    document.getElementById('unsignedCount').textContent = d.unsigned.length;
+    document.getElementById('totalCount').textContent = d.signed.length + d.unsigned.length;
+    if (d.summary) {
+      document.getElementById('totalAmount').textContent = d.summary.totalAmountText || '-';
+      document.getElementById('summaryLabel').textContent =
+        '발표 최대 총액 합계 · 잔류 ' + d.summary.stayed + ' · 이적 ' + d.summary.moved;
+    }
+    document.getElementById('compStatus').textContent = d.compensation.status;
+    document.getElementById('compDetail').textContent = d.compensation.detail;
+    document.getElementById('note').textContent = d.note;
+    render();
+  })
+  .catch(function(){
+    document.getElementById('checked').textContent =
+      '데이터를 불러오지 못했습니다. 잠시 후 다시 열어 주세요.';
+  });
+document.getElementById('search').addEventListener('input', render);
+</script>
+</body>
+</html>
