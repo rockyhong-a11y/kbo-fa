@@ -17,8 +17,8 @@ body.dark .bottomTabs{background:#151d28;border-top-color:#263650}
 body.dark .themeBtn{background:#151d28;border-color:#263650}
 .score{background:#101828;color:#fff;border-radius:14px;padding:20px;margin-bottom:14px}
 .score .top{display:flex;justify-content:space-between;gap:12px;color:#cbd5e1;font-size:14px}
-.score .big{font-size:48px;font-weight:800;line-height:1.15;margin:6px 0}
-.score .big span{font-size:20px;font-weight:600;color:#cbd5e1}
+.score .big{font-size:42px;white-space:nowrap;font-weight:800;line-height:1.15;margin:6px 0}
+.score .big span{font-size:17px;font-weight:600;color:#cbd5e1}
 .bar{height:10px;background:rgba(255,255,255,.2);border-radius:999px;overflow:hidden;margin:12px 0}
 .bar i{display:block;height:100%;background:#34d399;border-radius:999px}
 .score .grid{display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;gap:8px}
@@ -115,8 +115,8 @@ function teamColor(tm){
 }
 var TEAM_LOGOS={"LG": "https://upload.wikimedia.org/wikipedia/en/a/a7/LG_Twins_2017_logo.svg", "한화": "https://upload.wikimedia.org/wikipedia/en/5/55/Hanwha_Eagles_logo_alt_2.png", "SSG": "https://upload.wikimedia.org/wikipedia/en/8/86/SSG_Landers.png", "삼성": "https://upload.wikimedia.org/wikipedia/en/0/0e/Samsung_Lions.svg", "KT": "https://upload.wikimedia.org/wikipedia/en/e/e5/KT_Wiz.svg", "두산": "https://upload.wikimedia.org/wikipedia/en/9/98/Doosan_Bears.svg", "KIA": "https://upload.wikimedia.org/wikipedia/en/2/2f/Kia_Tigers_logo.svg", "롯데": "https://upload.wikimedia.org/wikipedia/en/e/ef/Lotte_Giants_logo.svg", "NC": "https://logotyp.us/file/nc-dinos.svg", "키움": "https://upload.wikimedia.org/wikipedia/en/d/dc/Kiwoom_Heroes.svg", "요미우리": "https://upload.wikimedia.org/wikipedia/commons/b/be/Yomiuri_Giants_insignia.svg", "한신": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Hanshin_Tigers_cap_insignia.svg", "DeNA": "https://upload.wikimedia.org/wikipedia/commons/5/51/Yokohama_DeNA_BayStars_insignia.svg", "히로시마": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hiroshima_Toyo_Carp_insignia.svg", "주니치": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Chunichi_Dragons_insignia.svg", "야쿠르트": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tokyo_Yakult_Swallows_insignia.svg", "소프트뱅크": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Fukuoka_SoftBank_Hawks_insignia.svg", "닛폰햄": "https://upload.wikimedia.org/wikipedia/commons/7/78/Hokkaido_Nippon-Ham_Fighters_insignia.svg", "오릭스": "https://upload.wikimedia.org/wikipedia/commons/b/be/Orix_Buffaloes_insignia.svg", "라쿠텐": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Rakuten_eagles_insignia.svg", "세이부": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Seibu_lions_insignia.svg", "지바롯데": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Chiba_Lotte_Marines_insignia.svg"};
 function teamLogo(tm){
-  if(/^[A-Z]{2,3}$/.test(tm))return '<img class="logoImg" src="https://a.espncdn.com/i/teamlogos/mlb/500/'+tm.toLowerCase()+'.png" alt="'+esc(tm)+' 로고" loading="lazy" onerror="this.style.display=\'none\'">';
   if(TEAM_LOGOS[tm])return '<img class="logoImg" src="'+TEAM_LOGOS[tm]+'" alt="'+esc(tm)+' 로고" loading="lazy" onerror="this.style.display=\'none\'">';
+  if(/^[A-Z]{2,3}$/.test(tm))return '<img class="logoImg" src="https://a.espncdn.com/i/teamlogos/mlb/500/'+tm.toLowerCase()+'.png" alt="'+esc(tm)+' 로고" loading="lazy" onerror="this.style.display=\'none\'">';
   var initials=tm.replace(/[^A-Za-z0-9]/g,'').slice(0,3)||tm.slice(0,2);
   return '<span class="logo" style="background:'+teamColor(tm)+'">'+esc(initials)+'</span>';
 }
@@ -126,8 +126,11 @@ function renderList(id,items,q){
   var shown=items.filter(function(p){return !q||p.name.indexOf(q)!==-1||p.detail.indexOf(q)!==-1;});
   document.getElementById(id).innerHTML=shown.length?shown.map(function(p){
     var det=esc(p.detail);
-    Object.keys(TEAM_COLORS_LIGHT).forEach(function(tm){
-      det=det.split(tm).join('<span style="color:'+teamColor(tm)+';font-weight:700">'+tm+'</span>');
+    var allTeams=Object.keys(TEAM_COLORS_LIGHT).concat(Object.keys(TEAM_LOGOS));
+    if(DATA&&DATA.leagues)allTeams=allTeams.concat(DATA.leagues.mlb.lineups.map(function(t){return t.team;})).concat(DATA.leagues.npb.lineups.map(function(t){return t.team;}));
+    allTeams=[...new Set(allTeams)].sort(function(a,b){return b.length-a.length;});
+    allTeams.forEach(function(tm){
+      det=det.split(tm).join(teamLogo(tm)+'<span style="color:'+teamColor(tm)+';font-weight:700">'+tm+'</span>');
     });
     return '<li><strong>'+esc(p.name)+'</strong><span class="detail">'+det+'</span></li>';}).join('')
     :'<li>검색 결과가 없습니다.</li>';
