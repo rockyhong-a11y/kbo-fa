@@ -107,7 +107,7 @@ var DATA=null,currentTeam=0,currentLeague='kbo';
 function leagueData(){return currentLeague==='kbo'?DATA:DATA.leagues[currentLeague];}
 var TEAM_COLORS_LIGHT={'LAD':'#005a9c','NYY':'#132448','NYM':'#ff5910','BOS':'#bd3039','CHC':'#0e3386','요미우리':'#f97709','한신':'#000000','소프트뱅크':'#f5c400','LG':'#a50034','한화':'#e64a00','SSG':'#ce0e2d','삼성':'#074ca1','KT':'#111111','두산':'#131230','KIA':'#d90429','롯데':'#041e42','NC':'#315288','키움':'#570514'};
 var TEAM_COLORS_DARK={'LAD':'#60a5fa','NYY':'#93c5fd','NYM':'#fb923c','BOS':'#f87171','CHC':'#93c5fd','요미우리':'#fb923c','한신':'#f8fafc','소프트뱅크':'#fde047','LG':'#ff5c8a','한화':'#ff8a3d','SSG':'#ff5a76','삼성':'#5aa9ff','KT':'#f8fafc','두산':'#a5b4fc','KIA':'#ff6b6b','롯데':'#7dd3fc','NC':'#93c5fd','키움':'#f0abfc'};
-function teamColor(tm){
+function teamColor(tm){return document.body.classList.contains('dark')?'#7dd3fc':'#0369a1';
   var map=document.body.classList.contains('dark')?TEAM_COLORS_DARK:TEAM_COLORS_LIGHT;
   if(map[tm])return map[tm];
   var h=0;for(var i=0;i<tm.length;i++)h=(h*47+tm.charCodeAt(i)*31)%360;
