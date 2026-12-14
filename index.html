@@ -9,6 +9,8 @@
 *{box-sizing:border-box}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;margin:0;background:#eef1f4;color:#101828}
 main{max-width:768px;margin:0 auto;padding:16px 16px 40px}
+.themeBtn{position:fixed;top:14px;right:14px;z-index:10;width:46px;height:46px;border-radius:50%;border:1px solid #d9e0e8;background:#fff;font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+body.dark .themeBtn{background:#151d28;border-color:#263650}
 .score{background:#101828;color:#fff;border-radius:14px;padding:20px;margin-bottom:14px}
 .score .top{display:flex;justify-content:space-between;gap:12px;color:#cbd5e1;font-size:14px}
 .score .big{font-size:48px;font-weight:800;line-height:1.15;margin:6px 0}
@@ -46,24 +48,23 @@ li:first-child{border-top:0}
 .spot.dh{background:#7c2d12}
 @media (max-width:560px){li{flex-direction:column;gap:2px}.detail{text-align:left}.spot{font-size:12px;padding:4px 7px}}
 
-@media (prefers-color-scheme:dark){
-body{background:#0b1017;color:#eef2f7}
-section{background:#151d28;border-color:#263650}
-section.comp{border-color:#f5b04c}
-.tab{background:#151d28;border-color:#263650;color:#94a3b8}
-.tab.active{background:#eef2f7;color:#101828}
-.search{background:#151d28;border-color:#263650;color:#eef2f7}
-.team{background:#151d28;color:#e2e8f0}
-li{border-top-color:#263650}
-.detail,.note{color:#94a3b8}
-.choice{background:#1e293b}
-.badge{background:#3a2a12;color:#f5b04c}
-h2 .g{color:#2fbf8f} h2 .o{color:#f5b04c}
-.pos{color:#2fbf8f}
-}
+body.dark{background:#0b1017;color:#eef2f7}
+body.dark section{background:#151d28;border-color:#263650}
+body.dark section.comp{border-color:#f5b04c}
+body.dark .tab{background:#151d28;border-color:#263650;color:#94a3b8}
+body.dark .tab.active{background:#eef2f7;color:#101828}
+body.dark .search{background:#151d28;border-color:#263650;color:#eef2f7}
+body.dark .team{background:#151d28;color:#e2e8f0}
+body.dark li{border-top-color:#263650}
+body.dark .detail,body.dark .note{color:#94a3b8}
+body.dark .choice{background:#1e293b}
+body.dark .badge{background:#3a2a12;color:#f5b04c}
+body.dark h2 .g{color:#2fbf8f} h2 .o{color:#f5b04c}
+body.dark .pos{color:#2fbf8f}
 </style>
 </head>
 <body>
+<button class="themeBtn" id="themeBtn" aria-label="다크모드 토글">💡</button>
 <main>
 <div class="score">
 <div class="top"><span>승인 FA 22명 중</span><span id="checked">불러오는 중…</span></div>
@@ -156,6 +157,11 @@ fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)th
   render();
 }).catch(function(){document.getElementById('checked').textContent='데이터를 불러오지 못했습니다.';});
 document.getElementById('search').addEventListener('input',render);
+if(localStorage.getItem('kbofa-theme')==='dark')document.body.classList.add('dark');
+document.getElementById('themeBtn').addEventListener('click',function(){
+  var dark=document.body.classList.toggle('dark');
+  localStorage.setItem('kbofa-theme',dark?'dark':'light');
+});
 document.getElementById('tabFa').addEventListener('click',function(){showTab(false);});
 document.getElementById('tabLineup').addEventListener('click',function(){showTab(true);});
 </script>
