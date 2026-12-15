@@ -129,9 +129,8 @@ function renderList(id,items,q){
     var allTeams=Object.keys(TEAM_COLORS_LIGHT).concat(Object.keys(TEAM_LOGOS)).concat(['지바 롯데']);
     if(DATA&&DATA.leagues)allTeams=allTeams.concat(DATA.leagues.mlb.lineups.map(function(t){return t.team;})).concat(DATA.leagues.npb.lineups.map(function(t){return t.team;})).concat(DATA.leagues.cpbl?DATA.leagues.cpbl.lineups.map(function(t){return t.team;}):[]);
     allTeams=[...new Set(allTeams)].sort(function(a,b){return b.length-a.length;});
-    allTeams.forEach(function(tm){
-      det=det.split(tm).join(teamLogo(tm)+'<span style="color:'+teamColor(tm)+';font-weight:700">'+tm+'</span>');
-    });
+    var re=new RegExp('('+allTeams.map(function(t){return t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}).join('|')+')','g');
+    det=det.replace(re,function(tm){return teamLogo(tm)+'<span style="color:'+teamColor(tm)+';font-weight:700">'+tm+'</span>';});
     return '<li><strong>'+esc(p.name)+'</strong><span class="detail">'+det+'</span></li>';}).join('')
     :'<li>검색 결과가 없습니다.</li>';
 }
