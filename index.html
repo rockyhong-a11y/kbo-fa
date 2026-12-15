@@ -165,7 +165,8 @@ function renderLineup(){
     '<div class="field">'+spots+pitcher+'</div>'+
     '<section><h2>'+esc(t.team)+' 타선</h2><ul>'+rows(t.batting)+'</ul></section>'+
     '<section><h2>'+esc(t.team)+' 투수</h2><ul>'+rows(t.pitching)+'</ul></section>'+
-    (t.moves&&t.moves.length?'<section><h2>반영 사항</h2><p class="moves">'+t.moves.map(esc).join('<br>')+'</p></section>':'');
+    (t.moves&&t.moves.length?'<section><h2>반영 사항</h2><p class="moves">'+t.moves.map(esc).join('<br>')+'</p></section>':'')+
+    (currentLeague!=='kbo'&&leagueData().broadcast?'<section><h2>중계 정보</h2><p class="moves">'+esc(leagueData().broadcast)+'</p></section>':'');
   Array.prototype.forEach.call(document.querySelectorAll('.team'),function(b){
     b.addEventListener('click',function(){currentTeam=+b.getAttribute('data-i');renderLineup();});});
 }
