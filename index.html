@@ -163,8 +163,8 @@ function renderLineup(){
   var pitcher=t.pitching.length?'<div class="spot" style="left:50%;top:64%"><small>선발</small>'+esc(t.pitching[0].name)+'</div>':'';
   document.getElementById('lineupBody').innerHTML=
     '<div class="field">'+spots+pitcher+'</div>'+
-    '<section><h2>'+esc(t.team)+' 타선</h2><ul>'+rows(t.batting)+'</ul></section>'+
-    '<section><h2>'+esc(t.team)+' 투수</h2><ul>'+rows(t.pitching)+'</ul></section>'+
+    '<section><h2 style="color:'+teamColor(t.team)+'">'+teamLogo(t.team)+esc(t.team)+' 타선</h2><ul>'+rows(t.batting)+'</ul></section>'+
+    '<section><h2 style="color:'+teamColor(t.team)+'">'+teamLogo(t.team)+esc(t.team)+' 투수</h2><ul>'+rows(t.pitching)+'</ul></section>'+
     (t.moves&&t.moves.length?'<section><h2>반영 사항</h2><p class="moves">'+t.moves.map(esc).join('<br>')+'</p></section>':'')+
     (currentLeague!=='kbo'&&leagueData().broadcast?'<section><h2>중계 정보</h2><p class="moves">'+esc(leagueData().broadcast)+'</p></section>':'');
   Array.prototype.forEach.call(document.querySelectorAll('.team'),function(b){
