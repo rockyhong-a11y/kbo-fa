@@ -180,6 +180,16 @@ function showTab(lineup){
 function loadData(){fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
   DATA=d;
   document.getElementById('checked').textContent='마지막 확인 '+d.checkedAt.replace('T',' ').slice(5,16)+' · 공식 발표 기준';
+  fetch('checked-at.json?t='+Date.now(),{cache:'no-store'}).then(function(r){
+    if(!r.ok)throw new Error('check time unavailable');
+    return r.json();
+  }).then(function(meta){
+    if(DATA===d && meta && typeof meta.checkedAt==='string' &&
+      /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+09:00$/.test(meta.checkedAt) &&
+      Number.isFinite(Date.parse(meta.checkedAt))){
+      document.getElementById('checked').textContent='마지막 확인 '+meta.checkedAt.replace('T',' ').slice(5,16)+' · 공식 발표 기준';
+    }
+  }).catch(function(){});
   document.getElementById('signedCount').textContent=d.signed.length;
   document.getElementById('scoreSub').textContent='계약 완료 '+d.signed.length+'명 · 미계약 '+d.unsigned.length+'명';
   document.getElementById('progress').style.width=(d.signed.length/(d.signed.length+d.unsigned.length)*100)+'%';
