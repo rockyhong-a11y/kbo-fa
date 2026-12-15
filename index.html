@@ -9,10 +9,14 @@
 *{box-sizing:border-box}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;margin:0;background:#eef1f4;color:#101828}
 main{max-width:768px;margin:0 auto;padding:16px 16px 96px}
-.bottomTabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;background:#fff;border-top:1px solid #d9e0e8;padding-bottom:env(safe-area-inset-bottom)}
-body.dark .bottomTabs{background:#151d28;border-top-color:#263650}
-.bottomTabs button{flex:1;padding:14px 0;background:none;border:0;font-size:17px;font-weight:800;color:#94a3b8;cursor:pointer}
-.bottomTabs button.active{color:#0b6e4f;box-shadow:inset 0 3px 0 #0b6e4f}
+.bottomTabs{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #cbd5e1;box-shadow:0 -4px 16px rgba(15,23,42,.10)}
+.bottomTabs button{flex:1;min-width:0;min-height:44px;padding:8px 0;border:1px solid #cbd5e1;border-radius:10px;background:#f1f5f9;color:#334155;font-size:16px;font-weight:800;cursor:pointer}
+.bottomTabs button.active{background:#0b6e4f;border-color:#0b6e4f;color:#fff;box-shadow:0 2px 6px rgba(11,110,79,.25)}
+.bottomTabs button:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+body.dark .bottomTabs{background:#151d28;border-top-color:#334155}
+body.dark .bottomTabs button{background:#1e293b;border-color:#475569;color:#dbe4ef}
+body.dark .bottomTabs button.active{background:#86efac;border-color:#86efac;color:#064e3b;box-shadow:none}
+body.dark .bottomTabs button:focus-visible{outline-color:#93c5fd}
 .themeBtn{position:fixed;top:14px;right:14px;z-index:10;width:46px;height:46px;border-radius:50%;border:1px solid #d9e0e8;background:#fff;font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.15)}
 body.dark .themeBtn{background:#151d28;border-color:#263650}
 .score{background:#101828;color:#fff;border-radius:14px;padding:20px;margin-bottom:14px}
@@ -101,7 +105,7 @@ body.dark .pos{color:#2fbf8f}
 </div>
 <p class="note" id="note"></p>
 </main>
-<nav class="bottomTabs"><button id="leagueKbo" class="active">KBO</button><button id="leagueMlb">MLB</button><button id="leagueNpb">NPB</button><button id="leagueCpbl">CPBL</button></nav>
+<nav class="bottomTabs" aria-label="리그 선택"><button id="leagueKbo" class="active" aria-pressed="true">KBO</button><button id="leagueMlb" aria-pressed="false">MLB</button><button id="leagueNpb" aria-pressed="false">NPB</button><button id="leagueCpbl" aria-pressed="false">CPBL</button></nav>
 <script>
 var DATA=null,currentTeam=0,currentLeague='kbo';
 function leagueData(){return currentLeague==='kbo'?DATA:DATA.leagues[currentLeague];}
@@ -221,7 +225,11 @@ function renderLeague(){
   document.querySelectorAll('.score .grid span')[1].textContent=currentLeague==='kbo'?'이적':'미계약';
   document.querySelectorAll('.score .grid span')[2].textContent=currentLeague==='kbo'?'발표 총액 합계':'리그';
   document.getElementById('note').textContent=(L.note||DATA.note)+' 외국인 계약·방출·FA·군 전역을 반영한 예상 라인업이며, 미확정 요소는 미확정으로 표시합니다.';
-  ['Kbo','Mlb','Npb','Cpbl'].forEach(function(x){document.getElementById('league'+x).className=(currentLeague===x.toLowerCase()?'active':'');});
+  ['Kbo','Mlb','Npb','Cpbl'].forEach(function(x){
+    var button=document.getElementById('league'+x),selected=currentLeague===x.toLowerCase();
+    button.classList.toggle('active',selected);
+    button.setAttribute('aria-pressed',String(selected));
+  });
   render();renderLineup();
 }
 ['Kbo','Mlb','Npb','Cpbl'].forEach(function(x){document.getElementById('league'+x).addEventListener('click',function(){currentLeague=x.toLowerCase();currentTeam=0;renderLeague();window.scrollTo(0,0);});});
