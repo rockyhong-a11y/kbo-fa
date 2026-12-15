@@ -177,7 +177,7 @@ function showTab(lineup){
   document.getElementById('tabLineup').className='tab'+(lineup?' active':'');
   if(lineup)renderLineup();
 }
-fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+function loadData(){fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
   DATA=d;
   document.getElementById('checked').textContent='마지막 확인 '+d.checkedAt.replace('T',' ').slice(5,16)+' · 공식 발표 기준';
   document.getElementById('signedCount').textContent=d.signed.length;
@@ -192,7 +192,8 @@ fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)th
   document.getElementById('compDetail').textContent=d.compensation.detail;
   document.getElementById('note').textContent=d.note+' 외국인 계약·방출·FA·군 전역을 반영한 예상 라인업이며, 미확정 요소는 미확정으로 표시합니다.';
   renderLeague();
-}).catch(function(){document.getElementById('checked').textContent='데이터를 불러오지 못했습니다.';});
+}).catch(function(){document.getElementById('checked').textContent='데이터를 불러오지 못했습니다.';});}
+loadData();setInterval(loadData,300000);
 function renderLeague(){
   if(!DATA)return;
   var L=leagueData(),total=L.signed.length+L.unsigned.length;
