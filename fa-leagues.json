@@ -1,12 +1,160 @@
 {
   "mlb": {
-    "checkedAt": "2026-12-17T12:56:18+09:00"
+    "checkedAt": "2026-12-17T13:07:36+09:00",
+    "signed": [
+      {
+        "name": "타릭 스쿠발",
+        "detail": "LAD → NYM · 9년 $450M"
+      },
+      {
+        "name": "프레디 페랄타",
+        "detail": "TB → BAL · 5년 $125M"
+      },
+      {
+        "name": "트레버 로저스",
+        "detail": "BAL → CHC · 5년 $120M"
+      },
+      {
+        "name": "사토 데루아키",
+        "detail": "한신 → CHC · 6년 $120M"
+      },
+      {
+        "name": "아드리안 모레혼",
+        "detail": "SD → TOR · 5년 $115M"
+      },
+      {
+        "name": "스즈키 세이야",
+        "detail": "CHC → SD · 5년 $110M"
+      },
+      {
+        "name": "마이클 킹",
+        "detail": "SD 잔류 · 4년 $108M"
+      },
+      {
+        "name": "다이라 가이마",
+        "detail": "세이부 → TOR · 5년 $80M"
+      },
+      {
+        "name": "제이크 바우어스",
+        "detail": "MIL → BOS · 4년 $58M"
+      },
+      {
+        "name": "더스틴 메이",
+        "detail": "MIL → CWS · 3년 $52.5M"
+      },
+      {
+        "name": "이마나가 쇼타",
+        "detail": "CHC → TEX · 3년 $51M"
+      },
+      {
+        "name": "포스터 그리핀",
+        "detail": "CLE 잔류 · 3년 $48M"
+      },
+      {
+        "name": "루이스 아라에스",
+        "detail": "PHI → NYY · 3년 $45M"
+      },
+      {
+        "name": "타이 프랑스",
+        "detail": "SD 잔류 · 6년 $45M"
+      },
+      {
+        "name": "닉 마르티네스",
+        "detail": "TB → CWS · 2년 $44M"
+      },
+      {
+        "name": "패트릭 산도발",
+        "detail": "BOS → COL · 3년 $42M"
+      },
+      {
+        "name": "타일러 말레",
+        "detail": "ATL 잔류 · 2년 $40M"
+      },
+      {
+        "name": "알렉스 베시아",
+        "detail": "LAD → NYM · 3년 $39M"
+      },
+      {
+        "name": "브라이언 아브레우",
+        "detail": "HOU → SD · 3년 $37.5M"
+      },
+      {
+        "name": "에반 필립스",
+        "detail": "LAD → ATL · 3년 $35M"
+      },
+      {
+        "name": "이토 히로미",
+        "detail": "닛폰햄 → CHC · 포스팅 · 1년, 2028년 구단 옵션 (12/1 미국 현지 발표)"
+      }
+    ],
+    "unsigned": [
+      {
+        "name": "랜디 아로사레나",
+        "detail": "SEA · LF"
+      },
+      {
+        "name": "브랜던 라우",
+        "detail": "PIT · 2B"
+      },
+      {
+        "name": "이안 햅",
+        "detail": "CHC · LF"
+      },
+      {
+        "name": "라이셀 이글레시아스",
+        "detail": "ATL · 마무리"
+      },
+      {
+        "name": "케이시 마이즈",
+        "detail": "SD · SP"
+      },
+      {
+        "name": "로비 레이",
+        "detail": "SD · SP"
+      },
+      {
+        "name": "카슨 켈리",
+        "detail": "CHC · C"
+      },
+      {
+        "name": "테일러 워드",
+        "detail": "SEA · OF"
+      },
+      {
+        "name": "트렌트 그리샴",
+        "detail": "NYY · CF"
+      },
+      {
+        "name": "조지 스프링어",
+        "detail": "TOR · DH/OF"
+      },
+      {
+        "name": "J.P. 크로포드",
+        "detail": "SEA · SS"
+      },
+      {
+        "name": "에우헤니오 수아레스",
+        "detail": "CIN · 3B"
+      },
+      {
+        "name": "브랜던 우드러프",
+        "detail": "MIL · SP"
+      },
+      {
+        "name": "그레고리 소토",
+        "detail": "PIT · RP"
+      },
+      {
+        "name": "잭 갤런",
+        "detail": "ARI · SP"
+      }
+    ]
   },
   "npb": {
-    "checkedAt": "2026-12-17T12:56:18+09:00"
+    "checkedAt": "2026-12-17T13:07:36+09:00"
   },
   "cpbl": {
-    "checkedAt": "2026-12-17T12:56:18+09:00",
+    "checkedAt": "2026-12-17T13:07:36+09:00",
     "note": "국내 FA 신청: 왕웨이천. 해외 이동: 쩡쥔위에의 메츠 마이너 계약 확인, 린카이웨이 계약 미확인. 국내 FA와 해외 이동은 구분합니다."
   }
 }
