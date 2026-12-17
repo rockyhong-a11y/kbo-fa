@@ -43,6 +43,8 @@ ul{list-style:none;margin:0;padding:0}
 li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #e5eaf0}
 li:first-child{border-top:0}
 .detail{color:#5b6b7f;text-align:right}
+.mlb-season-stat{display:block;font-size:.82rem;margin-top:3px;color:inherit;line-height:1.45}
+#mlbStatsSource a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .note{color:#5b6b7f;font-size:14px;line-height:1.6;text-align:center}
 .search{width:100%;padding:12px 14px;margin-bottom:14px;border-radius:999px;border:1px solid #d9e0e8;background:#fff;font-size:16px}
 .teams{margin-bottom:14px}
@@ -104,10 +106,44 @@ body.dark .pos{color:#2fbf8f}
 <div id="lineupBody"></div>
 </div>
 <p class="note" id="note"></p>
+<p class="note" id="mlbStatsSource" hidden>2026 MLB 정규시즌 성적: <a href="https://blfil.com/data-center" target="_blank" rel="noopener noreferrer">블루필드 데이터센터</a>. 성적 옆 구단은 2026시즌 기준이며 FA 계약 구단과 다를 수 있습니다. 원문에서 확인한 선수만 표시합니다.</p>
 </main>
 <nav class="bottomTabs" aria-label="리그 선택"><button id="leagueKbo" class="active" aria-pressed="true">KBO</button><button id="leagueMlb" aria-pressed="false">MLB</button><button id="leagueNpb" aria-pressed="false">NPB</button><button id="leagueCpbl" aria-pressed="false">CPBL</button></nav>
 <script>
 var DATA=null,currentTeam=0,currentLeague='kbo';
+var MLB_SEASON_2026={
+  "루이스 아라에스": "PHI · 151경기 · 타율 .310 · 6홈런 · OPS .764",
+  "브랜던 라우": "PIT · 150경기 · 타율 .260 · 35홈런 · OPS .824",
+  "랜디 아로사레나": "SEA · 154경기 · 타율 .281 · 26홈런 · OPS .865",
+  "스즈키 세이야": "CHC · 143경기 · 타율 .270 · 26홈런 · OPS .841",
+  "테일러 워드": "SEA · 143경기 · 타율 .225 · 7홈런 · OPS .670",
+  "제이크 바우어스": "MIL · 144경기 · 타율 .266 · 26홈런 · OPS .873",
+  "조지 스프링어": "TOR · 126경기 · 타율 .249 · 15홈런 · OPS .726",
+  "타이 프랑스": "SD · 133경기 · 타율 .295 · 21홈런 · OPS .865",
+  "트렌트 그리샴": "NYY · 121경기 · 타율 .211 · 18홈런 · OPS .703",
+  "J.P. 크로포드": "SEA · 116경기 · 타율 .221 · 14홈런 · OPS .687",
+  "카슨 켈리": "CHC · 121경기 · 타율 .258 · 10홈런 · OPS .712",
+  "마이클 킹": "SD · 32경기 · ERA 3.21 · 185.0이닝 · 159탈삼진",
+  "닉 마르티네스": "TB · 31경기 · ERA 3.10 · 180.0이닝 · 109탈삼진",
+  "이마나가 쇼타": "CHC · 32경기 · ERA 3.77 · 174.1이닝 · 174탈삼진",
+  "포스터 그리핀": "CLE · 31경기 · ERA 3.60 · 172.2이닝 · 158탈삼진",
+  "트레버 로저스": "BAL · 30경기 · ERA 4.03 · 169.2이닝 · 157탈삼진",
+  "프레디 페랄타": "TB · 32경기 · ERA 4.42 · 169.0이닝 · 156탈삼진",
+  "로비 레이": "SD · 31경기 · ERA 3.59 · 165.2이닝 · 140탈삼진",
+  "타릭 스쿠발": "LAD · 26경기 · ERA 2.72 · 158.2이닝 · 186탈삼진",
+  "타일러 말레": "ATL · 27경기 · ERA 3.99 · 149.0이닝 · 137탈삼진",
+  "더스틴 메이": "MIL · 31경기 · ERA 4.70 · 145.2이닝 · 144탈삼진",
+  "케이시 마이즈": "SD · 26경기 · ERA 4.32 · 131.1이닝 · 110탈삼진",
+  "잭 갤런": "AZ · 22경기 · ERA 6.07 · 105.1이닝 · 64탈삼진",
+  "아드리안 모레혼": "SD · 76경기 · ERA 2.83 · 86.0이닝 · 107탈삼진",
+  "패트릭 산도발": "BOS · 15경기 · ERA 5.12 · 70.1이닝 · 73탈삼진",
+  "그레고리 소토": "PIT · 69경기 · ERA 3.63 · 67.0이닝 · 79탈삼진",
+  "브라이언 아브레우": "HOU · 66경기 · ERA 3.73 · 62.2이닝 · 80탈삼진",
+  "라이셀 이글레시아스": "ATL · 59경기 · ERA 2.55 · 60.0이닝 · 64탈삼진",
+  "알렉스 베시아": "LAD · 72경기 · ERA 2.64 · 58.0이닝 · 74탈삼진",
+  "브랜던 우드러프": "MIL · 9경기 · ERA 2.98 · 45.1이닝 · 47탈삼진",
+  "에반 필립스": "LAD · 31경기 · ERA 3.46 · 26.0이닝 · 33탈삼진"
+};
 function leagueData(){return currentLeague==='kbo'?DATA:DATA.leagues[currentLeague];}
 var TEAM_COLORS_LIGHT={'LAD':'#005a9c','NYY':'#132448','NYM':'#ff5910','BOS':'#bd3039','CHC':'#0e3386','요미우리':'#f97709','한신':'#000000','소프트뱅크':'#f5c400','LG':'#a50034','한화':'#e64a00','SSG':'#ce0e2d','삼성':'#074ca1','KT':'#111111','두산':'#131230','KIA':'#d90429','롯데':'#041e42','NC':'#315288','키움':'#570514'};
 var TEAM_COLORS_DARK={'LAD':'#60a5fa','NYY':'#93c5fd','NYM':'#fb923c','BOS':'#f87171','CHC':'#93c5fd','요미우리':'#fb923c','한신':'#f8fafc','소프트뱅크':'#fde047','LG':'#ff5c8a','한화':'#ff8a3d','SSG':'#ff5a76','삼성':'#5aa9ff','KT':'#f8fafc','두산':'#a5b4fc','KIA':'#ff6b6b','롯데':'#7dd3fc','NC':'#93c5fd','키움':'#f0abfc'};
@@ -138,7 +174,8 @@ function renderList(id,items,q){
     allTeams=[...new Set(allTeams)].sort(function(a,b){return b.length-a.length;});
     var re=new RegExp('('+allTeams.map(function(t){return t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}).join('|')+')','g');
     det=det.replace(re,function(tm){return teamLogo(tm)+'<span style="color:'+teamColor(tm)+';font-weight:700">'+tm+'</span>';});
-    return '<li><strong>'+esc(p.name)+'</strong><span class="detail">'+det+'</span></li>';}).join('')
+    var stat=currentLeague==='mlb'&&Object.prototype.hasOwnProperty.call(MLB_SEASON_2026,p.name)?MLB_SEASON_2026[p.name]:'';
+    return '<li><strong>'+esc(p.name)+'</strong><span class="detail">'+det+(stat?'<span class="mlb-season-stat">2026 성적 · '+esc(stat)+'</span>':'')+'</span></li>';}).join('')
     :'<li>검색 결과가 없습니다.</li>';
 }
 function render(){
@@ -223,6 +260,7 @@ function loadData(){return Promise.all([
 loadData();setInterval(loadData,300000);
 function renderLeague(){
   if(!DATA)return;
+  document.getElementById('mlbStatsSource').hidden=currentLeague!=='mlb';
   renderChecked();
   var L=leagueData(),total=L.signed.length+L.unsigned.length;
   document.getElementById('signedCount').textContent=L.signed.length;
