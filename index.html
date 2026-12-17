@@ -181,19 +181,32 @@ function showTab(lineup){
   document.getElementById('tabLineup').className='tab'+(lineup?' active':'');
   if(lineup)renderLineup();
 }
-function loadData(){fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+var CHECKED_KBO=null, CHECKED_LEAGUES={};
+function renderChecked(){
+  var k=currentLeague, v=k==='kbo'?CHECKED_KBO:CHECKED_LEAGUES[k];
+  var iso=/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+09:00$/;
+  document.getElementById('checked').textContent=k.toUpperCase()+' · '+(typeof v==='string'&&iso.test(v)&&Number.isFinite(Date.parse(v))?'마지막 확인 '+v.replace('T',' ').slice(5,16)+' KST':'자동 확인 기록 없음')+' · 공식 발표 기준';
+}
+function publicJson(name){return fetch(name+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(name);return r.json();});}
+function loadData(){return Promise.all([
+  publicJson('data.json'),
+  publicJson('checked-at.json').catch(function(){return null;}),
+  publicJson('fa-leagues.json').catch(function(){return null;})
+]).then(function(values){
+  var d=values[0], meta=values[1], ext=values[2];
   DATA=d;
-  document.getElementById('checked').textContent='마지막 확인 '+d.checkedAt.replace('T',' ').slice(5,16)+' · 공식 발표 기준';
-  fetch('checked-at.json?t='+Date.now(),{cache:'no-store'}).then(function(r){
-    if(!r.ok)throw new Error('check time unavailable');
-    return r.json();
-  }).then(function(meta){
-    if(DATA===d && meta && typeof meta.checkedAt==='string' &&
-      /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+09:00$/.test(meta.checkedAt) &&
-      Number.isFinite(Date.parse(meta.checkedAt))){
-      document.getElementById('checked').textContent='마지막 확인 '+meta.checkedAt.replace('T',' ').slice(5,16)+' · 공식 발표 기준';
+  CHECKED_KBO=meta&&meta.checkedAt||null;
+  CHECKED_LEAGUES={};
+  ['mlb','npb','cpbl'].forEach(function(k){
+    var l=ext&&ext[k];
+    if(!l||!d.leagues||!d.leagues[k])return;
+    CHECKED_LEAGUES[k]=l.checkedAt;
+    if(Array.isArray(l.signed)&&Array.isArray(l.unsigned)){
+      d.leagues[k].signed=l.signed;
+      d.leagues[k].unsigned=l.unsigned;
     }
-  }).catch(function(){});
+    if(typeof l.note==='string')d.leagues[k].note=l.note;
+  });
   document.getElementById('signedCount').textContent=d.signed.length;
   document.getElementById('scoreSub').textContent='계약 완료 '+d.signed.length+'명 · 미계약 '+d.unsigned.length+'명';
   document.getElementById('progress').style.width=(d.signed.length/(d.signed.length+d.unsigned.length)*100)+'%';
@@ -210,6 +223,7 @@ function loadData(){fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(fun
 loadData();setInterval(loadData,300000);
 function renderLeague(){
   if(!DATA)return;
+  renderChecked();
   var L=leagueData(),total=L.signed.length+L.unsigned.length;
   document.getElementById('signedCount').textContent=L.signed.length;
   document.querySelector('.score .big').childNodes[1].textContent=' / '+total+' ';
