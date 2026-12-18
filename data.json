@@ -33,6 +33,10 @@
       "name": "양의지"
     },
     {
+      "detail": "두산 잔류 · 4년 최대 44억원(보장 32억원·인센티브 12억원)",
+      "name": "정수빈"
+    },
+    {
       "detail": "한화 잔류 · 2+2년 27억원",
       "name": "박상원"
     },
@@ -87,10 +91,6 @@
       "name": "박치국"
     },
     {
-      "detail": "두산 · B등급",
-      "name": "정수빈"
-    },
-    {
       "detail": "KIA · C등급",
       "name": "김호령"
     },
@@ -104,9 +104,9 @@
     }
   ],
   "summary": {
-    "stayed": 9,
+    "stayed": 10,
     "moved": 2,
-    "totalAmountText": "835억원"
+    "totalAmountText": "879억원"
   },
   "lineups": [
     {
