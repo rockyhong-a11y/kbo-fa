@@ -13,6 +13,10 @@
   ],
   "signed": [
     {
+      "name": "박동원",
+      "detail": "LG → 두산 · 4년 최대 50억원 (계약금 26억·연봉 12억·인센티브 12억)"
+    },
+    {
       "name": "김호령",
       "detail": "KIA → 키움 · 4년 55억원 (계약금 15억·연봉 20억·옵션 20억)"
     },
@@ -87,10 +91,6 @@
       "name": "오윤석"
     },
     {
-      "detail": "LG · B등급",
-      "name": "박동원"
-    },
-    {
       "detail": "두산 · B등급",
       "name": "박치국"
     },
@@ -105,8 +105,8 @@
   ],
   "summary": {
     "stayed": 10,
-    "moved": 3,
-    "totalAmountText": "934억원"
+    "moved": 4,
+    "totalAmountText": "984억원"
   },
   "lineups": [
     {
