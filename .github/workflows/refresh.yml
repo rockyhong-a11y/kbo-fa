@@ -1,25 +1,24 @@
 name: refresh-checked-at
 on:
   workflow_dispatch:
+  push:
+    branches: [fa-auto-refresh]
 permissions:
-  contents: write
+  contents: read
 jobs:
-  refresh:
+  probe:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Update checkedAt
-        run: |
+      - run: |
+          UA='Mozilla/5.0 (compatible; kbo-fa-refresh)'
+          curl -sL -m 30 https://issue.daum.net/robots.txt -A "$UA" | head -20
+          curl -sL -m 30 -A "$UA" -o p.html -w '%{http_code} %{size_download} %{url_effective}\n' https://issue.daum.net/sports/kbostoveleague
           python3 - <<'PY'
-          import json, datetime
-          with open('data.json', encoding='utf-8') as f: d=json.load(f)
-          d['checkedAt']=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec='seconds')
-          with open('data.json','w',encoding='utf-8') as f: json.dump(d,f,ensure_ascii=False,indent=2)
+          import re
+          h=open('p.html',encoding='utf-8').read()
+          print(h[:1500])
+          print('scripts',re.findall(r'<script[^>]*src="([^"]+)"',h)[:30])
+          for n in ('박동원','김민혁','전병우','권희동'):
+              for m in list(re.finditer(n,h))[:6]:
+                  print('@@',n,m.start(),repr(h[max(0,m.start()-300):m.start()+500]))
           PY
-      - name: Commit
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          git diff --cached --quiet || git commit -m "chore: 확인 시각 자동 갱신"
-          git push
