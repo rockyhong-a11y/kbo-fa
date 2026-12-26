@@ -15,6 +15,14 @@ jobs:
       - name: Update KBO FA
         run: |
           curl -fsSL --retry 3 -m 60 -o /tmp/fa.html https://issue.daum.net/sports/kbostoveleague
+          cp data.json /tmp/d.json
+          python3 -c "
+          import json
+          d=json.load(open('data.json')); T={'박동원':'LG','전병우':'삼성','배정대':'KT','박상원':'한화'}
+          d['unsigned']+=[{'detail':T[p['name']]+' · B등급','name':p['name']} for p in d['signed'] if p['name'] in T]
+          d['signed']=[p for p in d['signed'] if p['name'] not in T]
+          json.dump(d,open('data.json','w'),ensure_ascii=False,indent=2)"
+          python3 refresh.py /tmp/fa.html; cp /tmp/d.json data.json
           python3 refresh.py /tmp/fa.html
       - name: Commit
         run: |
