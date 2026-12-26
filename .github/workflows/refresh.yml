@@ -3,22 +3,24 @@ on:
   workflow_dispatch:
   push:
     branches: [fa-auto-refresh]
+  schedule:
+    - cron: '17 0,4,8,12 * * *' # KST 09·13·17·21시 17분
 permissions:
-  contents: read
+  contents: write
 jobs:
-  probe:
+  refresh:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          curl -sL -m 30 -o p.html https://issue.daum.net/sports/kbostoveleague
-          python3 - <<'PY'
-          import re
-          h=open('p.html',encoding='utf-8').read()
-          its=re.findall(r'<li class="item_player ([^"]+)">(.*?)</li>',h,re.S)
-          print(len(its))
-          for c,b in its:
-              n=re.search(r'class="txt_name">([^<]+)',b).group(1)
-              k=re.search(r'<span class="txt_contract">.*?(?=<span class="info_card)',b,re.S)
-              print('@@',c,n,k and k.group(0))
-          for x in re.findall(r'<li class="item_tl.*?</li>',h,re.S)[:9]: print('TL',re.sub(r'<[^>]+>',' ',x)[:300])
-          PY
+      - uses: actions/checkout@v4
+      - name: Update KBO FA
+        run: |
+          curl -fsSL --retry 3 -m 60 -o /tmp/fa.html https://issue.daum.net/sports/kbostoveleague
+          python3 refresh.py /tmp/fa.html
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json checked-at.json
+          git diff --cached --quiet || git commit -m "chore: KBO FA 현황 자동 갱신"
+          git pull --rebase
+          git push
